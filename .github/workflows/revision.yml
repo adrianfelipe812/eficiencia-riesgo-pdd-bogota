@@ -1,0 +1,60 @@
+# Revisión automática: corre en cada pull request y en cada cambio que llega a main.
+# Si algún paso falla, el PR muestra una marca roja con el detalle del paso que falló.
+# Qué hace y cómo leer el resultado: docs/REVISION_AUTOMATICA.md
+name: Revisión automática
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:        # también se puede lanzar a mano desde la pestaña «Actions»
+
+permissions:
+  contents: read
+
+concurrency:                # si llega un cambio nuevo al mismo PR, se cancela la revisión anterior
+  group: revision-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  revision:
+    name: Pruebas, tablero y reproducción
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - name: Traer el repositorio
+        uses: actions/checkout@v4
+
+      - name: Instalar Python 3.14 (la versión con la que se generaron los resultados)
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Instalar Node (para revisar la sintaxis del tablero)
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Instalar las librerías con las versiones exactas
+        run: python -m pip install -r requirements.txt
+
+      - name: 1. Pruebas automáticas
+        run: python -m pytest -q
+
+      - name: 2. La plantilla del tablero se reconstruye igual y sin errores de sintaxis
+        run: |
+          python scripts/construir_plantilla.py
+          git diff --exit-code --stat tablero/plantilla_foco.html || {
+            echo "::error::tablero/plantilla_foco.html no coincide con lo que producen los scripts ajustar_*.py. Ejecute python scripts/construir_plantilla.py y python scripts/generar_tablero.py y suba el resultado."
+            exit 1
+          }
+
+      - name: 3. Muestra del tablero contra los Excel originales de la SDP
+        run: python scripts/validar_muestra.py
+
+      - name: 4. Reproducción completa (datos, Gold, auditoría y tablero)
+        run: python scripts/reproducir.py
