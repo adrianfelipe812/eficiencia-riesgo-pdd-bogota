@@ -2,7 +2,13 @@
 Actividades: mismas filas que Silver|13089|13089|Sí
 Actividades: sin duplicados por actividad y corte|0|0|Sí
 Metas: mismas filas que Silver (meta x corte)|3825|3825|Sí
+Indicadores: mismas filas que Silver (indicador x corte)|3964|3964|Sí
+Indicadores: cada uno pertenece a una meta del mismo corte|True|True|Sí
 Metas: sin duplicados por meta y corte|0|0|Sí
+Ponderación: cada meta de cada corte tiene su peso en el Plan (%)|100.0|100.0|Sí
+Ponderación: los pesos de las metas suman 1 en cada corte|True|True|Sí
+Niveles: cada corte tiene el avance oficial de la SDP por nivel (%)|100.0|100.0|Sí
+Niveles: el avance ponderado reproduce el oficial de la SDP (diferencia < 0,05 puntos)|True|True|Sí
 Metas: cada corte tiene las 425 metas producto|425|425|Sí
 Dinero: recursos programados no cambian al agregar (millones)|287263316.17|287263316.17|Sí
 Dinero: giros no cambian al agregar (millones)|101498147.73|101498147.73|Sí

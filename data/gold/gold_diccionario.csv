@@ -1,6 +1,8 @@
 ﻿tabla|columna|significado|unidad|origen
 gold_meta_corte|fecha_corte|Fecha del corte trimestral de seguimiento al que corresponde la fila.|fecha|Avance del Plan (SDP)
 gold_meta_corte|vigencia|Año al que pertenece el corte.|año|Calculado
+gold_meta_corte|plan_codigo|Código del Plan de Desarrollo en SEGPLAN (17 = Bogotá Camina Segura).|código|SEGPLAN (hoja SEGPLAN_Fisico)
+gold_meta_corte|plan_nombre|Nombre del Plan de Desarrollo.|texto|SEGPLAN (hoja SEGPLAN_Fisico)
 gold_meta_corte|objetivo_codigo|Código del objetivo estratégico del Plan.|código|Avance del Plan (SDP)
 gold_meta_corte|objetivo_nombre|Nombre del objetivo estratégico.|texto|Avance del Plan (SDP)
 gold_meta_corte|programa_codigo|Código del programa.|código|Avance del Plan (SDP)
@@ -10,6 +12,10 @@ gold_meta_corte|meta_producto_nombre|Enunciado de la meta producto.|texto|Avance
 gold_meta_corte|avance_vigencia|Avance físico oficial de la meta frente a lo programado para el año del corte.|% (puede superar 100)|Avance del Plan (SDP)
 gold_meta_corte|avance_transcurrido|Avance físico oficial desde el inicio del Plan hasta el año del corte.|%|Avance del Plan (SDP)
 gold_meta_corte|avance_plan|Avance físico oficial frente a todo el cuatrienio.|%|Avance del Plan (SDP)
+gold_meta_corte|ponderacion_objetivo|Peso del objetivo estratégico dentro del Plan (los cinco suman 1).|proporción|SEGPLAN (hoja SEGPLAN_Fisico)
+gold_meta_corte|ponderacion_programa|Peso del programa dentro de su objetivo (suman 1 en cada objetivo).|proporción|SEGPLAN (hoja SEGPLAN_Fisico)
+gold_meta_corte|ponderacion_meta|Peso de la meta dentro de su programa (suman 1 en cada programa).|proporción|SEGPLAN (hoja SEGPLAN_Fisico)
+gold_meta_corte|peso_pdd|Peso de la meta en el Plan: objetivo × programa × meta (las 425 suman 1). El avance de un grupo de metas es Σ peso · avance / Σ peso, como agrega la SDP.|proporción|Calculado
 gold_meta_corte|n_actividades|Número de actividades de proyectos de inversión asociadas a la meta en ese corte.|conteo|Gestión-Inversión (SDP)
 gold_meta_corte|n_entidades|Número de entidades que aportan actividades a la meta.|conteo|Gestión-Inversión (SDP)
 gold_meta_corte|n_actividades_programadas|Actividades con magnitud física programada mayor que cero para el año.|conteo|Calculado
@@ -113,6 +119,29 @@ gold_barrera_fragmento|categoria|Clave de la categoría (ver gold_catalogo_barre
 gold_barrera_fragmento|categoria_nombre|Nombre legible de la categoría.|texto|Análisis de texto
 gold_barrera_fragmento|es_barrera|Falso solo para 'Avance programado para más adelante', que explica el avance pero no es un obstáculo.|sí/no|Análisis de texto
 gold_barrera_fragmento|frase_evidencia|Primera frase del relato que activó la categoría. Permite comprobar la clasificación leyendo.|texto|PDF Gestión-Inversión por entidad
+gold_indicador_corte|fecha_corte|Corte trimestral de seguimiento.|fecha|Avance del Plan (SDP)
+gold_indicador_corte|meta_producto_codigo|Meta producto a la que pertenece el indicador.|código|Avance del Plan (SDP)
+gold_indicador_corte|indicador_codigo|Código del indicador en SEGPLAN. Una meta puede tener más de un indicador (425 metas, 443 indicadores).|código|Avance del Plan (SDP)
+gold_indicador_corte|indicador_nombre|Qué mide el indicador.|texto|Avance del Plan (SDP)
+gold_indicador_corte|avance_vigencia|Avance físico oficial del indicador frente a lo programado para el año del corte.|% (puede superar 100)|Avance del Plan (SDP)
+gold_indicador_corte|avance_transcurrido|Avance físico oficial del indicador desde el inicio del Plan hasta el año del corte.|%|Avance del Plan (SDP)
+gold_indicador_corte|avance_plan|Avance físico oficial del indicador frente a todo el cuatrienio.|%|Avance del Plan (SDP)
+gold_nivel_corte|fecha_corte|Corte trimestral de seguimiento.|fecha|Avance del Plan (SDP)
+gold_nivel_corte|nivel|Nivel del Plan: plan, objetivo (objetivo estratégico) o programa.|texto|Calculado
+gold_nivel_corte|plan_codigo|Código del Plan de Desarrollo.|código|SEGPLAN (hoja SEGPLAN_Fisico)
+gold_nivel_corte|plan_nombre|Nombre del Plan de Desarrollo.|texto|SEGPLAN (hoja SEGPLAN_Fisico)
+gold_nivel_corte|objetivo_codigo|Código del objetivo estratégico (vacío en el nivel plan).|código|Avance del Plan (SDP)
+gold_nivel_corte|objetivo_nombre|Nombre del objetivo estratégico.|texto|Avance del Plan (SDP)
+gold_nivel_corte|programa_codigo|Código del programa dentro de su objetivo (vacío en los niveles plan y objetivo).|código|Avance del Plan (SDP)
+gold_nivel_corte|programa_nombre|Nombre del programa.|texto|Avance del Plan (SDP)
+gold_nivel_corte|n_metas|Metas producto que forman el nivel en ese corte.|metas|Calculado
+gold_nivel_corte|avance_vigencia|Avance de vigencia del nivel, ponderado con peso_pdd como la SDP.|%|Calculado
+gold_nivel_corte|avance_transcurrido|Avance transcurrido del nivel, ponderado con peso_pdd.|%|Calculado
+gold_nivel_corte|avance_plan|Avance del Plan (cuatrienio) del nivel, ponderado con peso_pdd.|%|Calculado
+gold_nivel_corte|avance_vigencia_oficial|Avance de vigencia publicado por la SDP (solo cortes con el Excel de Avance del Plan en el repositorio).|%|Avance del Plan (SDP)
+gold_nivel_corte|avance_transcurrido_oficial|Avance transcurrido publicado por la SDP.|%|Avance del Plan (SDP)
+gold_nivel_corte|avance_plan_oficial|Avance del Plan publicado por la SDP.|%|Avance del Plan (SDP)
+gold_nivel_corte|diferencia_max_puntos|Mayor diferencia entre el avance ponderado y el oficial en los tres avances (vacío si no hay dato oficial).|puntos|Calculado
 gold_meta_corte|barrera_contratacion|1 si algún relato de la meta menciona la barrera 'Contratación': Demoras o problemas en procesos de selección, adjudicación, firma, ejecución o liquidación de contratos y convenios.|1/0|Análisis de texto
 gold_meta_corte|barrera_coordinacion_recursos_y_tecnica|1 si algún relato de la meta menciona la barrera 'Coordinación, recursos y aspectos técnicos': Dependencia de otras entidades, recursos insuficientes, estudios u obras que toman más tiempo, o fallas de información y sistemas. Se agrupan porque el texto no permite separarlas. FIABILIDAD BAJA (precisión 44 % en la auditoría): sirve para ubicar la frase y leerla, no para contar ni como variable del modelo.|1/0|Análisis de texto
 gold_meta_corte|barrera_tramites_y_permisos|1 si algún relato de la meta menciona la barrera 'Trámites, permisos y asuntos jurídicos': Licencias, permisos, aprobaciones, conceptos, actos administrativos o gestión de predios pendientes.|1/0|Análisis de texto

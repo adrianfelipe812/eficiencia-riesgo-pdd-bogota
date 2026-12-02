@@ -22,7 +22,7 @@ MARCA = "/* uso-movil */"
 
 O = "html.enc-oscuro"
 ETIQUETAS_BANDEJA = ["Avance de vigencia", "Comprometido", "Girado", "Relato", "Alerta"]
-ETIQUETAS_ACTIVIDADES = ["Programado", "Entregado", "% entregado", "Recursos", "Comprometido", "Girado", "Estado"]
+ETIQUETAS_ACTIVIDADES = ["Entrega física", "Recursos programados", "Comprometido", "Girado"]   # ver ajustar_seleccion.py
 antes = lambda tabla, etiquetas, desde: "\n".join(
     f'  .{tabla} tbody td:nth-child({i})::before{{content:"{e}"}}' for i, e in enumerate(etiquetas, desde))
 
@@ -54,7 +54,7 @@ CSS = MARCA + f"""
   .enc-bandeja tbody tr,.enc-acts tbody tr{{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.625rem .75rem;padding:.875rem 1rem}}
   .enc-bandeja tbody td,.enc-acts tbody td{{display:block;max-width:none;padding:0!important;text-align:left!important;white-space:normal}}
   .enc-bandeja tbody td::before,.enc-acts tbody td::before{{display:block;margin-bottom:2px;font-size:10.5px;font-weight:500;color:#64748b}}
-  .enc-bandeja tbody td:first-child,.enc-acts tbody td:first-child,.enc-acts tbody td:nth-child(2),.enc-acts tbody td:nth-child(9){{grid-column:1/-1}}
+  .enc-bandeja tbody td:first-child,.enc-acts tbody td:first-child,.enc-acts tbody td:nth-child(2),.enc-acts tbody td:nth-child(3){{grid-column:1/-1}}
   .enc-bandeja tbody td:first-child::before,.enc-acts tbody td:first-child::before,.enc-acts tbody td:nth-child(2)::before{{content:none}}
   .enc-bandeja tbody td:nth-child(5){{grid-column:span 2}}
   .enc-bandeja tbody td .ml-auto{{margin-left:0}}

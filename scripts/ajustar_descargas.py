@@ -8,8 +8,9 @@ original de la SDP disponible en ese corte:
   - Gestión e inversión (Excel).
 Si el corte no tiene alguno de los archivos, su botón no aparece. La barra lateral se desplaza sola
 si no cabe en la pantalla. Cada botón descarga la copia del
-repositorio (data/raw, ruta relativa: funciona al abrir tablero/index.html dentro del repositorio) y, si
-se conoce, ofrece también el enlace oficial de la SDP. La lista sale de data/FUENTES.csv
+repositorio (data/raw, ruta relativa: funciona al abrir tablero/index.html dentro del repositorio). Debajo
+del último archivo va una sola vez «Enlace oficial SDP», a la página de la SDP donde se publican todos (se
+abre en una pestaña nueva); antes se repetía bajo cada archivo con el mismo destino. La lista sale de data/FUENTES.csv
 (descargas_por_corte() en scripts/generar_tablero.py).
 
 Como la plantilla es una aplicación compilada, el cambio reemplaza fragmentos exactos. Si la plantilla
@@ -18,6 +19,9 @@ ya tiene el ajuste, no hace nada.
     python scripts/ajustar_descargas.py
 """
 from pathlib import Path
+
+# Página oficial de la SDP donde se publican los reportes de seguimiento (Avance PDD y Gestión-Inversión).
+PAGINA_SDP = "https://www.sdp.gov.co/gestion-a-la-inversion/programacion-y-seguimiento-a-la-inversion/seguimiento"
 
 PLANTILLA = Path(__file__).resolve().parents[1] / "tablero" / "plantilla_foco.html"
 MARCA = "/* descargas-barra-lateral */"
@@ -50,10 +54,11 @@ COMPONENTE = (
     '(0,u.jsx)("label",{htmlFor:"f-cut-desc",className:"enc-desc-lbl",children:"Fecha de corte"}),'
     '(0,u.jsx)("select",{id:"f-cut-desc",className:"enc-desc-sel",value:c,onChange:e=>F(e.target.value),'
     'children:K.map(z=>(0,u.jsx)("option",{value:z,children:z===U?`${fl(z)} (\\xFAltimo corte)`:fl(z)},z))}),'
-    'D.length?(0,u.jsx)("div",{className:"enc-desc-lista",children:D.map(z=>(0,u.jsxs)($.Fragment,{children:['
+    'D.length?(0,u.jsx)("div",{className:"enc-desc-lista",children:D.map((z,zi)=>(0,u.jsxs)($.Fragment,{children:['
     '(0,u.jsxs)("a",{href:z.a.r,download:z.a.n,title:z.a.n,className:"enc-desc-btn",children:[(0,u.jsx)(Iu,{"aria-hidden":"true"}),'
     '(0,u.jsxs)("span",{children:[z.n,(0,u.jsx)("small",{children:`${z.x} \\xB7 ${mb(z.a.b)}`})]})]}),'
-    'z.a.u&&(0,u.jsx)("a",{href:z.a.u,target:"_blank",rel:"noopener noreferrer",className:"enc-desc-sdp",children:"Enlace oficial SDP"})]},z.k))}):'
+    'zi===D.length-1&&D.some(w=>w.a.u)&&(0,u.jsx)("a",{href:"' + PAGINA_SDP + '",target:"_blank",rel:"noopener noreferrer",className:"enc-desc-sdp",'
+    'title:"Abre la p\xE1gina oficial de seguimiento al Plan de Desarrollo en sdp.gov.co, donde la SDP publica estos archivos",children:"Enlace oficial SDP"})]},z.k))}):'
     '(0,u.jsx)("p",{className:"enc-desc-vacio",children:"No hay archivos fuente de este corte en el repositorio."})]})}'
 )
 ANCLA_COMPONENTE = "function ox({activeView:f,onSelectView:S,descargas:encDesc}){"   # ya con el cambio de firma

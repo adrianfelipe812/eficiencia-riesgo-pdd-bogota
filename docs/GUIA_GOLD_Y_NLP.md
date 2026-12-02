@@ -120,9 +120,11 @@ Todas están en `data/gold/`, en CSV y reunidas en el libro `gold_pdd.xlsx` (una
 | `gold_actividad_corte` | Una actividad en un corte | 13.089 | Detalle de qué actividades explican el resultado de la meta, con su avance año por año del Plan |
 | `gold_narrativa_fragmento` | Un relato leído del PDF | 3.991 | Consultar el texto original y su clasificación |
 | `gold_barrera_fragmento` | Una barrera encontrada en un relato | 373 | Ver la frase que sustenta cada barrera |
+| `gold_indicador_corte` | Un indicador de una meta en un corte | 3.964 | Buscar y filtrar por indicador, con su avance oficial |
+| `gold_nivel_corte` | El Plan, un objetivo estratégico o un programa en un corte | 405 | Avance de vigencia, transcurrido y del Plan ponderado como la SDP, junto al dato oficial cuando está disponible |
 | `gold_catalogo_barreras` | Una categoría | 7 | Definición y expresiones buscadas |
-| `gold_diccionario` | Una columna | 120 | Significado, unidad y origen de cada dato |
-| `gold_control_calidad` | Una comprobación | 19 | Verificar que la construcción no alteró los datos |
+| `gold_diccionario` | Una columna | 149 | Significado, unidad y origen de cada dato |
+| `gold_control_calidad` | Una comprobación | 25 | Verificar que la construcción no alteró los datos |
 | `gold_auditoria_extraccion` | Un PDF | 4 | Rótulos encontrados, relatos obtenidos y celdas vacías |
 | `gold_auditoria_nlp_resumen` | Una medida de acierto | 20 | Precisión y sensibilidad del clasificador |
 | `gold_auditoria_nlp` | Un relato leído por una persona | 180 | Comparación uno a uno con el clasificador |
@@ -152,6 +154,15 @@ Todas están en `data/gold/`, en CSV y reunidas en el libro `gold_pdd.xlsx` (una
 | `riesgo_relativo_siguiente` | Variable que el modelo anticipa (ver sección 6) |
 
 ### Entidades normalizadas
+
+### Niveles del Plan y ponderaciones
+
+El Plan tiene cuatro niveles: Plan de Desarrollo → objetivo estratégico → programa → meta producto (→ indicador). La SDP publica el avance de vigencia, el transcurrido y el del Plan en cada nivel, y **no los agrega con promedios simples sino con pesos**: el avance de un programa es la suma de sus metas por el peso de cada una dentro del programa; el de un objetivo, la de sus programas; el del Plan, la de sus objetivos. Con un promedio simple el avance del Plan al 30/09/2026 saldría 68,04 % en vez del oficial 68,58 %.
+
+- **Fuentes (Bronze).** Las ponderaciones están en la hoja `SEGPLAN_Fisico` de `data/raw/segplan/Tablero_SEGPLAN_Sep2026_Estudiantes.xlsx` (columnas `PLAN_NIVEL1_PONDERACION1`, `PLAN_NIVEL2_PONDERACION2` y `PLAN_META_PRODUCTO_PONDERACION.1`). El avance oficial por nivel está en las hojas `PlanDesarrollo`, `ObjetivoEstratégico` y `Programa` de los Excel de Avance del Plan de `data/raw/avance_plan/`, uno por corte (los nueve, descargados de las páginas «Avance PDD» de sdp.gov.co y registrados en `data/FUENTES.csv`). La SDP cambió los encabezados entre cortes y publicó los avances en porcentaje hasta 2025 y en proporción después, a veces mezclados en un mismo archivo: el lector reconoce las tres variantes de encabezados y detecta la unidad en cada hoja, sin cambiar ningún valor. En los nueve cortes, los avances por meta de esos Excel coinciden con Silver (1.275 comparaciones por corte, cero diferencias).
+- **Silver.** `scripts/ponderar_plan.py` escribe `data/silver/avance_plan/ponderacion.csv` (una fila por meta con sus tres pesos y `peso_pdd` = objetivo × programa × meta; las 425 suman 1) y `nivel_oficial.csv` (avance oficial por nivel en los nueve cortes, con el archivo del que sale cada fila).
+- **Gold.** `gold_meta_corte` suma el plan y las ponderaciones de cada meta; `gold_nivel_corte` calcula el avance ponderado de cada nivel en los nueve cortes y lo pone junto al oficial. Cuatro controles de calidad comprueban que cada meta tiene peso, que los pesos suman 1 en cada corte, que todos los cortes tienen el dato oficial por nivel y que el cálculo ponderado lo reproduce con una diferencia menor a 0,05 puntos: hasta junio de 2025 la SDP publicó dos decimales y la mayor diferencia es 0,035; desde septiembre de 2025, con todos los decimales, es 0,004. **El tablero no muestra el cálculo ponderado: muestra el valor del Excel.** El cálculo sirve solo para comprobar que entendemos cómo agrega la SDP.
+- **Ponderaciones en el tiempo.** Vienen del corte de septiembre de 2026; al reproducir el dato oficial de los nueve cortes dentro del redondeo, se confirma que la SDP usó los mismos pesos desde 2024.
 
 Los nombres de las entidades se normalizan con `data/raw/Normalizacion_Entidades.xlsx` (nombre oficial con sigla, NIT, códigos SIGEP y de Hacienda, sector). `scripts/normalizar_entidades.py` lo lleva a Silver (`data/silver/entidades/entidad.csv`), cruzando por el código de Hacienda, que es el mismo `entidad_codigo` de Gestión-Inversión con cuatro dígitos. Gold agrega `entidad_nombre_sigla` en `gold_actividad_corte` y `gold_narrativa_fragmento`, y es el nombre que muestra el tablero. Si una entidad nueva no está en el Excel, el script lo avisa: hay que agregarla con su código de Hacienda.
 
