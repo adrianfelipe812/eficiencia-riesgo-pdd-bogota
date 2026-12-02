@@ -1,0 +1,406 @@
+﻿fecha_corte|nivel|plan_codigo|plan_nombre|objetivo_codigo|objetivo_nombre|programa_codigo|programa_nombre|n_metas|avance_vigencia|avance_transcurrido|avance_plan|avance_vigencia_oficial|avance_transcurrido_oficial|avance_plan_oficial|diferencia_max_puntos
+30/09/2024|plan|17|Bogotá Camina Segura|||||425|28,2173|28,2173|6,4416|28,21|28,21|6,44|0,0073
+30/09/2024|objetivo|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|||57|27,615|27,615|8,3185|27,62|27,62|8,32|0,005
+30/09/2024|objetivo|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|||100|41,5941|41,5941|9,8197|41,58|41,58|9,82|0,0141
+30/09/2024|objetivo|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|||69|28,6348|28,6348|5,1293|28,64|28,64|5,14|0,0107
+30/09/2024|objetivo|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|||114|18,3151|18,3151|3,9694|18,32|18,32|3,96|0,0094
+30/09/2024|objetivo|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|||85|35,2124|35,2124|7,6647|35,21|35,21|7,66|0,0047
+30/09/2024|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|01|Diálogo social y cultura ciudadana para la convivencia pacifica y la recuperación de la confianza|9|43,0769|43,0769|7,4818|43,08|43,08|7,48|0,0031
+30/09/2024|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|02|Cero tolerancia a las violencias contra las mujeres y basadas en género|7|58,8358|58,8358|14,709|58,84|58,84|14,71|0,0042
+30/09/2024|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|03|Desmantelamiento de estructuras criminales y delincuenciales con mejores capacidades y activos tecnológicos|4|31,1236|31,1236|3,6761|31,13|31,13|3,68|0,0064
+30/09/2024|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|04|Servicios centrados en la justicia|7|31,2801|31,2801|6,813|31,28|31,28|6,81|0,003
+30/09/2024|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|05|Espacio público seguro e inclusivo|17|16,1556|16,1556|8,7903|16,16|16,16|8,79|0,0044
+30/09/2024|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|06|Movilidad segura e inclusiva|13|60,0645|60,0645|12,485|60,06|60,06|12,48|0,005
+30/09/2024|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|07|Bogotá, una ciudad con menos Pobreza|5|22,7482|22,7482|4,8328|22,75|22,75|4,83|0,0028
+30/09/2024|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|08|Erradicación del hambre en Bogotá|7|25,3334|25,3334|3,9506|25,34|25,34|3,95|0,0066
+30/09/2024|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|09|Reducción de formas extremas de exclusión|5|52,2381|52,2381|11,9229|52,24|52,24|11,92|0,0029
+30/09/2024|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|10|Salud Pública Integrada e Integral|17|62,4322|62,4322|21,9542|62,44|62,44|21,97|0,0158
+30/09/2024|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|11|Salud con calidad y en el territorio|8|62,0262|62,0262|16,552|62,03|62,03|16,55|0,0038
+30/09/2024|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|12|Bogotá cuida a su gente|29|47,9103|47,9103|12,3737|47,9|47,9|12,36|0,0137
+30/09/2024|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|13|Bogotá, un territorio de paz y reconciliación en donde todos puedan volver a empezar|7|32,8023|32,8023|6,6357|32,8|32,8|6,63|0,0057
+30/09/2024|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|14|Bogotá deportiva, recreativa, artística, patrimonial e intercultural|15|39,0166|39,0166|6,7503|39,02|39,02|6,76|0,0097
+30/09/2024|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|15|Bogotá protege todas las formas de vida|7|30,2854|30,2854|2,6675|30,29|30,29|2,67|0,0046
+30/09/2024|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|16|Atención Integral a la Primera Infancia y Educación como Eje del Potencial Humano|24|27,9519|27,9519|5,141|27,95|27,95|5,15|0,009
+30/09/2024|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|17|Formación para el trabajo y acceso a oportunidades educativas|3|54,708|54,708|6,5219|54,71|54,71|6,52|0,002
+30/09/2024|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|18|Ciencia, tecnología e innovación-CTel para desarrollar nuestro potencial y promover el de nuestros vecinos regionales|7|28,9294|28,9294|4,4338|28,93|28,93|4,43|0,0038
+30/09/2024|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|19|Desarrollo empresarial, productividad y empleo|15|13,7028|13,7028|2,3867|13,7|13,7|2,39|0,0033
+30/09/2024|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|20|Promoción del emprendimiento formal, equitativo e incluyente|12|28,3032|28,3032|10,327|28,3|28,3|10,33|0,0032
+30/09/2024|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|21|Bogotá Ciudad Portuaria|4|34,27|34,27|6,0295|34,27|34,27|6,03|0,0005
+30/09/2024|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|22|Bogotá, una ciudad de puertas abiertas al mundo|4|33,3547|33,3547|4,928|33,36|33,36|4,93|0,0053
+30/09/2024|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|23|Ordenamiento territorial sostenible, equilibrado y participativo|6|53,0281|53,0281|12,7917|53,03|53,03|12,79|0,0019
+30/09/2024|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|24|Revitalización y renovación urbana y rural con inclusión|12|36,1394|36,1394|7,4846|36,15|36,15|7,48|0,0106
+30/09/2024|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|25|Aumento de la resiliencia al cambio climático y reducción de la vulnerabilidad|24|23,8468|23,8468|5,3397|23,85|23,85|5,33|0,0097
+30/09/2024|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|26|Movilidad Sostenible|32|16,2779|16,2779|3,9161|16,28|16,28|3,91|0,0061
+30/09/2024|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|27|Gestión del riesgo de desastres para un territorio seguro|5|199,7302|199,7302|7,7078|199,73|199,73|7,71|0,0022
+30/09/2024|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|28|Reducción de emisiones y control del deterioro ambiental|9|38,1071|38,1071|5,3643|38,13|38,13|5,36|0,0229
+30/09/2024|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|29|Servicios públicos inclusivos y sostenibles|11|3,3705|3,3705|0,1707|3,38|3,38|0,17|0,0095
+30/09/2024|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|30|Atención del déficit social para un hábitat digno|7|9,32|9,32|2,011|9,32|9,32|2,01|0,001
+30/09/2024|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|31|Acceso equitativo de vivienda urbana y rural|8|44,1534|44,1534|5,6669|44,16|44,16|5,68|0,0131
+30/09/2024|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|32|Gobierno abierto, íntegro, transparente y corresponsable|13|45,0593|45,0593|9,0807|45,07|45,07|9,09|0,0107
+30/09/2024|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|33|Fortalecimiento institucional para un gobierno confiable|25|43,7413|43,7413|9,632|43,74|43,74|9,63|0,002
+30/09/2024|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|34|Talento Humano unido por la ciudadanía|1|0,0|0,0|0,0|0,0|0,0|0,0|0,0
+30/09/2024|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|35|Bogotá ciudad Inteligente|14|30,646|30,646|7,3651|30,67|30,67|7,38|0,024
+30/09/2024|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|36|Innovación Pública para la generación de confianza ciudadana|8|27,3288|27,3288|4,1107|27,33|27,33|4,11|0,0012
+30/09/2024|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|37|Construyendo confianza con la región|1|50,0|50,0|10,0|50,0|50,0|10,0|0,0
+30/09/2024|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|38|Gestión eficiente de los ingresos y gastos enfocados en la confianza ciudadana|6|42,1269|42,1269|9,7287|42,13|42,13|9,73|0,0031
+30/09/2024|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|39|Camino hacia una democracia deliberativa con un gobierno cercano a la gente y con participación ciudadana|17|38,4697|38,4697|7,5952|38,5|38,5|7,61|0,0303
+31/12/2024|plan|17|Bogotá Camina Segura|||||425|74,7763|74,7763|15,4892|74,78|74,78|15,51|0,0208
+31/12/2024|objetivo|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|||57|84,1368|84,1368|16,1977|84,14|84,14|16,21|0,0123
+31/12/2024|objetivo|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|||100|88,0207|88,0207|15,897|88,03|88,03|15,89|0,0093
+31/12/2024|objetivo|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|||69|68,8482|68,8482|18,2552|68,85|68,85|18,29|0,0348
+31/12/2024|objetivo|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|||114|62,9116|62,9116|12,4775|62,9|62,9|12,49|0,0125
+31/12/2024|objetivo|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|||85|93,6145|93,6145|20,8615|93,62|93,62|20,87|0,0085
+31/12/2024|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|01|Diálogo social y cultura ciudadana para la convivencia pacifica y la recuperación de la confianza|9|99,8809|99,8809|16,3234|99,88|99,88|16,31|0,0134
+31/12/2024|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|02|Cero tolerancia a las violencias contra las mujeres y basadas en género|7|70,1534|70,1534|17,5386|70,15|70,15|17,54|0,0034
+31/12/2024|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|03|Desmantelamiento de estructuras criminales y delincuenciales con mejores capacidades y activos tecnológicos|4|100,0|100,0|14,2892|100,0|100,0|14,29|0,0008
+31/12/2024|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|04|Servicios centrados en la justicia|7|83,494|83,494|11,4831|83,49|83,49|11,49|0,0069
+31/12/2024|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|05|Espacio público seguro e inclusivo|17|75,763|75,763|18,3018|75,76|75,76|18,32|0,0182
+31/12/2024|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|06|Movilidad segura e inclusiva|13|97,6665|97,6665|13,3672|97,67|97,67|13,36|0,0072
+31/12/2024|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|07|Bogotá, una ciudad con menos Pobreza|5|78,804|78,804|8,51|78,8|78,8|8,51|0,004
+31/12/2024|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|08|Erradicación del hambre en Bogotá|7|69,2995|69,2995|11,1852|69,3|69,3|11,19|0,0048
+31/12/2024|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|09|Reducción de formas extremas de exclusión|5|100,0|100,0|24,5612|100,0|100,0|24,57|0,0088
+31/12/2024|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|10|Salud Pública Integrada e Integral|17|92,2659|92,2659|25,2337|92,26|92,26|25,26|0,0263
+31/12/2024|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|11|Salud con calidad y en el territorio|8|93,45|93,45|22,4369|93,45|93,45|22,43|0,0069
+31/12/2024|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|12|Bogotá cuida a su gente|29|90,55|90,55|19,9566|90,55|90,55|19,95|0,0066
+31/12/2024|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|13|Bogotá, un territorio de paz y reconciliación en donde todos puedan volver a empezar|7|81,4444|81,4444|11,0198|81,44|81,44|11,02|0,0044
+31/12/2024|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|14|Bogotá deportiva, recreativa, artística, patrimonial e intercultural|15|98,9537|98,9537|20,1554|98,95|98,95|20,16|0,0046
+31/12/2024|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|15|Bogotá protege todas las formas de vida|7|93,151|93,151|10,8149|93,15|93,15|10,82|0,0051
+31/12/2024|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|16|Atención Integral a la Primera Infancia y Educación como Eje del Potencial Humano|24|67,0837|67,0837|20,4754|67,09|67,09|20,51|0,0346
+31/12/2024|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|17|Formación para el trabajo y acceso a oportunidades educativas|3|100,0|100,0|22,9031|100,0|100,0|22,91|0,0069
+31/12/2024|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|18|Ciencia, tecnología e innovación-CTel para desarrollar nuestro potencial y promover el de nuestros vecinos regionales|7|65,562|65,562|11,293|65,56|65,56|11,3|0,007
+31/12/2024|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|19|Desarrollo empresarial, productividad y empleo|15|76,7049|76,7049|9,8541|76,7|76,7|9,87|0,0159
+31/12/2024|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|20|Promoción del emprendimiento formal, equitativo e incluyente|12|72,7679|72,7679|16,5315|72,77|72,77|16,53|0,0021
+31/12/2024|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|21|Bogotá Ciudad Portuaria|4|60,225|60,225|14,9495|60,23|60,23|14,95|0,005
+31/12/2024|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|22|Bogotá, una ciudad de puertas abiertas al mundo|4|100,0|100,0|17,3861|100,0|100,0|17,39|0,0039
+31/12/2024|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|23|Ordenamiento territorial sostenible, equilibrado y participativo|6|100,0|100,0|20,1407|100,0|100,0|20,14|0,0007
+31/12/2024|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|24|Revitalización y renovación urbana y rural con inclusión|12|76,0115|76,0115|16,121|76,0|76,0|16,13|0,0115
+31/12/2024|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|25|Aumento de la resiliencia al cambio climático y reducción de la vulnerabilidad|24|77,2464|77,2464|12,7894|77,25|77,25|12,81|0,0206
+31/12/2024|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|26|Movilidad Sostenible|32|59,667|59,667|12,4902|59,67|59,67|12,5|0,0098
+31/12/2024|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|27|Gestión del riesgo de desastres para un territorio seguro|5|100,0|100,0|9,4632|100,0|100,0|9,47|0,0068
+31/12/2024|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|28|Reducción de emisiones y control del deterioro ambiental|9|89,6561|89,6561|12,7115|89,66|89,66|12,71|0,0039
+31/12/2024|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|29|Servicios públicos inclusivos y sostenibles|11|67,16|67,16|17,7077|67,16|67,16|17,71|0,0023
+31/12/2024|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|30|Atención del déficit social para un hábitat digno|7|41,73|41,73|7,4974|41,73|41,73|7,5|0,0026
+31/12/2024|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|31|Acceso equitativo de vivienda urbana y rural|8|80,4616|80,4616|10,2396|80,46|80,46|10,24|0,0016
+31/12/2024|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|32|Gobierno abierto, íntegro, transparente y corresponsable|13|97,3225|97,3225|21,0909|97,32|97,32|21,09|0,0025
+31/12/2024|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|33|Fortalecimiento institucional para un gobierno confiable|25|92,1081|92,1081|20,104|92,11|92,11|20,13|0,026
+31/12/2024|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|34|Talento Humano unido por la ciudadanía|1|100,0|100,0|25,0|100,0|100,0|25,0|0,0
+31/12/2024|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|35|Bogotá ciudad Inteligente|14|80,2352|80,2352|16,5246|80,24|80,24|16,54|0,0154
+31/12/2024|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|36|Innovación Pública para la generación de confianza ciudadana|8|100,0|100,0|17,3954|100,0|100,0|17,38|0,0154
+31/12/2024|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|37|Construyendo confianza con la región|1|100,0|100,0|20,0|100,0|100,0|20,0|0,0
+31/12/2024|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|38|Gestión eficiente de los ingresos y gastos enfocados en la confianza ciudadana|6|99,1359|99,1359|32,0923|99,14|99,14|32,08|0,0123
+31/12/2024|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|39|Camino hacia una democracia deliberativa con un gobierno cercano a la gente y con participación ciudadana|17|92,7124|92,7124|15,5118|92,71|92,71|15,52|0,0082
+31/03/2025|plan|17|Bogotá Camina Segura|||||425|32,5145|48,2187|25,1687|32,51|48,23|25,18|0,0113
+31/03/2025|objetivo|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|||57|31,0798|49,9789|24,9827|31,08|49,99|25,0|0,0173
+31/03/2025|objetivo|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|||100|43,9227|54,2342|26,4629|43,92|54,22|26,46|0,0142
+31/03/2025|objetivo|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|||69|45,4291|59,2391|37,1306|45,42|59,25|37,13|0,0109
+31/03/2025|objetivo|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|||114|17,9485|35,764|16,6789|17,94|35,77|16,7|0,0211
+31/03/2025|objetivo|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|||85|27,4684|53,3212|26,4815|27,47|53,32|26,5|0,0185
+31/03/2025|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|01|Diálogo social y cultura ciudadana para la convivencia pacifica y la recuperación de la confianza|9|8,2951|40,3576|18,3005|8,3|40,35|18,3|0,0076
+31/03/2025|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|02|Cero tolerancia a las violencias contra las mujeres y basadas en género|7|65,4946|69,0531|35,7545|65,5|69,06|35,77|0,0155
+31/03/2025|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|03|Desmantelamiento de estructuras criminales y delincuenciales con mejores capacidades y activos tecnológicos|4|37,416|51,3208|21,0965|37,42|51,33|21,1|0,0092
+31/03/2025|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|04|Servicios centrados en la justicia|7|58,0669|65,8422|32,9461|58,07|65,85|32,94|0,0078
+31/03/2025|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|05|Espacio público seguro e inclusivo|17|23,756|46,9201|25,5726|23,75|46,92|25,58|0,0074
+31/03/2025|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|06|Movilidad segura e inclusiva|13|34,3708|48,9517|21,5317|34,37|48,97|21,53|0,0183
+31/03/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|07|Bogotá, una ciudad con menos Pobreza|5|23,113|30,8863|14,3904|23,11|30,88|14,39|0,0063
+31/03/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|08|Erradicación del hambre en Bogotá|7|40,3935|55,7638|30,7665|40,4|55,77|30,78|0,0135
+31/03/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|09|Reducción de formas extremas de exclusión|5|41,7972|60,8322|38,1674|41,79|60,83|38,16|0,0074
+31/03/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|10|Salud Pública Integrada e Integral|17|53,9833|68,5379|36,2715|53,99|68,54|36,29|0,0185
+31/03/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|11|Salud con calidad y en el territorio|8|81,5724|83,2059|39,365|81,57|83,21|39,37|0,005
+31/03/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|12|Bogotá cuida a su gente|29|38,6944|54,1982|29,6008|38,69|54,2|29,62|0,0192
+31/03/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|13|Bogotá, un territorio de paz y reconciliación en donde todos puedan volver a empezar|7|36,5346|43,5139|19,5961|36,53|43,52|19,6|0,0061
+31/03/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|14|Bogotá deportiva, recreativa, artística, patrimonial e intercultural|15|16,8561|50,6178|24,4695|16,85|50,64|24,47|0,0222
+31/03/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|15|Bogotá protege todas las formas de vida|7|20,7937|40,6596|17,9075|20,8|40,66|17,91|0,0063
+31/03/2025|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|16|Atención Integral a la Primera Infancia y Educación como Eje del Potencial Humano|24|54,6675|66,1713|46,0573|54,67|66,18|46,05|0,0087
+31/03/2025|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|17|Formación para el trabajo y acceso a oportunidades educativas|3|27,7183|64,2003|30,1082|27,72|64,2|30,11|0,0018
+31/03/2025|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|18|Ciencia, tecnología e innovación-CTel para desarrollar nuestro potencial y promover el de nuestros vecinos regionales|7|27,6795|42,323|13,875|27,68|42,33|13,88|0,007
+31/03/2025|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|19|Desarrollo empresarial, productividad y empleo|15|18,9232|37,5157|17,1932|18,93|37,52|17,21|0,0168
+31/03/2025|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|20|Promoción del emprendimiento formal, equitativo e incluyente|12|16,3471|36,5079|17,5655|16,35|36,5|17,57|0,0079
+31/03/2025|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|21|Bogotá Ciudad Portuaria|4|5,8661|28,8312|17,3873|5,87|28,83|17,39|0,0039
+31/03/2025|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|22|Bogotá, una ciudad de puertas abiertas al mundo|4|39,2039|64,782|29,6486|39,21|64,78|29,64|0,0086
+31/03/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|23|Ordenamiento territorial sostenible, equilibrado y participativo|6|27,8042|54,9318|27,27|27,82|54,93|27,28|0,0158
+31/03/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|24|Revitalización y renovación urbana y rural con inclusión|12|22,0584|39,6783|20,3228|22,06|39,68|20,33|0,0072
+31/03/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|25|Aumento de la resiliencia al cambio climático y reducción de la vulnerabilidad|24|18,9441|36,2744|15,7668|18,93|36,26|15,76|0,0144
+31/03/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|26|Movilidad Sostenible|32|20,5608|39,3109|18,1894|20,56|39,33|18,21|0,0206
+31/03/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|27|Gestión del riesgo de desastres para un territorio seguro|5|28,793|41,2181|19,0441|28,79|41,21|19,04|0,0081
+31/03/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|28|Reducción de emisiones y control del deterioro ambiental|9|23,7132|38,0704|17,5864|23,72|38,08|17,58|0,0096
+31/03/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|29|Servicios públicos inclusivos y sostenibles|11|9,7038|29,8485|16,2924|9,69|29,87|16,29|0,0215
+31/03/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|30|Atención del déficit social para un hábitat digno|7|4,8454|17,5129|8,907|4,84|17,52|8,91|0,0071
+31/03/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|31|Acceso equitativo de vivienda urbana y rural|8|7,0605|25,7913|12,1458|7,06|25,79|12,14|0,0058
+31/03/2025|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|32|Gobierno abierto, íntegro, transparente y corresponsable|13|27,9426|51,1502|25,0377|27,95|51,16|25,03|0,0098
+31/03/2025|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|33|Fortalecimiento institucional para un gobierno confiable|25|33,4654|54,9517|27,078|33,46|54,95|27,11|0,032
+31/03/2025|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|34|Talento Humano unido por la ciudadanía|1|0,0|50,0|25,0|0,0|50,0|25,0|0,0
+31/03/2025|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|35|Bogotá ciudad Inteligente|14|25,9159|42,2341|22,3195|25,92|42,23|22,31|0,0095
+31/03/2025|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|36|Innovación Pública para la generación de confianza ciudadana|8|7,1731|39,448|19,8063|7,18|39,45|19,8|0,0069
+31/03/2025|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|37|Construyendo confianza con la región|1|70,0|70,0|35,0|70,0|70,0|35,0|0,0
+31/03/2025|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|38|Gestión eficiente de los ingresos y gastos enfocados en la confianza ciudadana|6|41,6312|65,7941|38,6006|41,64|65,8|38,59|0,0106
+31/03/2025|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|39|Camino hacia una democracia deliberativa con un gobierno cercano a la gente y con participación ciudadana|17|30,0648|48,1035|21,3692|30,08|48,12|21,37|0,0165
+30/06/2025|plan|17|Bogotá Camina Segura|||||425|47,636|58,7475|30,1256|47,65|58,76|30,12|0,014
+30/06/2025|objetivo|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|||57|50,6904|63,8577|32,5918|50,7|63,87|32,59|0,0123
+30/06/2025|objetivo|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|||100|56,1904|63,4904|30,6796|56,19|63,49|30,69|0,0104
+30/06/2025|objetivo|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|||69|61,4236|68,6625|41,896|61,43|68,66|41,9|0,0064
+30/06/2025|objetivo|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|||114|31,9114|46,1545|20,9471|31,93|46,17|20,94|0,0186
+30/06/2025|objetivo|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|||85|46,4181|65,1049|32,1726|46,43|65,1|32,18|0,0119
+30/06/2025|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|01|Diálogo social y cultura ciudadana para la convivencia pacifica y la recuperación de la confianza|9|45,3685|65,1545|31,5924|45,37|65,15|31,6|0,0076
+30/06/2025|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|02|Cero tolerancia a las violencias contra las mujeres y basadas en género|7|71,8466|74,0713|40,1069|71,84|74,07|40,11|0,0066
+30/06/2025|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|03|Desmantelamiento de estructuras criminales y delincuenciales con mejores capacidades y activos tecnológicos|4|67,2119|71,4927|30,8787|67,22|71,5|30,88|0,0081
+30/06/2025|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|04|Servicios centrados en la justicia|7|55,719|61,7032|36,7874|55,72|61,7|36,81|0,0226
+30/06/2025|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|05|Espacio público seguro e inclusivo|17|43,3863|61,2277|33,2016|43,38|61,23|33,2|0,0063
+30/06/2025|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|06|Movilidad segura e inclusiva|13|56,0636|65,8412|28,4346|56,07|65,86|28,44|0,0188
+30/06/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|07|Bogotá, una ciudad con menos Pobreza|5|35,9192|41,0794|18,4463|35,93|41,08|18,45|0,0108
+30/06/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|08|Erradicación del hambre en Bogotá|7|55,2125|67,2725|38,463|55,23|67,28|38,47|0,0175
+30/06/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|09|Reducción de formas extremas de exclusión|5|66,2079|78,5319|52,3002|66,21|78,53|52,3|0,0021
+30/06/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|10|Salud Pública Integrada e Integral|17|70,6602|80,0717|43,3902|70,66|80,08|43,42|0,0298
+30/06/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|11|Salud con calidad y en el territorio|8|86,512|86,6704|40,7759|86,51|86,68|40,8|0,0241
+30/06/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|12|Bogotá cuida a su gente|29|54,1781|64,9682|34,5867|54,2|64,96|34,6|0,0219
+30/06/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|13|Bogotá, un territorio de paz y reconciliación en donde todos puedan volver a empezar|7|44,4164|50,4826|22,3427|44,42|50,49|22,34|0,0074
+30/06/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|14|Bogotá deportiva, recreativa, artística, patrimonial e intercultural|15|36,2507|63,3179|30,5054|36,25|63,31|30,5|0,0079
+30/06/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|15|Bogotá protege todas las formas de vida|7|38,9622|55,2941|24,3641|38,97|55,29|24,36|0,0078
+30/06/2025|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|16|Atención Integral a la Primera Infancia y Educación como Eje del Potencial Humano|24|71,6953|75,4309|50,8365|71,69|75,44|50,83|0,0091
+30/06/2025|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|17|Formación para el trabajo y acceso a oportunidades educativas|3|54,0222|76,8069|35,8336|54,02|76,81|35,83|0,0036
+30/06/2025|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|18|Ciencia, tecnología e innovación-CTel para desarrollar nuestro potencial y promover el de nuestros vecinos regionales|7|38,1047|51,0585|16,9785|38,11|51,06|16,98|0,0053
+30/06/2025|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|19|Desarrollo empresarial, productividad y empleo|15|23,115|40,328|20,5443|23,13|40,34|20,55|0,015
+30/06/2025|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|20|Promoción del emprendimiento formal, equitativo e incluyente|12|38,2715|52,9641|27,5406|38,24|52,96|27,55|0,0315
+30/06/2025|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|21|Bogotá Ciudad Portuaria|4|34,6316|48,7335|30,5525|34,63|48,73|30,55|0,0035
+30/06/2025|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|22|Bogotá, una ciudad de puertas abiertas al mundo|4|52,955|71,7706|33,2672|52,96|71,77|33,27|0,005
+30/06/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|23|Ordenamiento territorial sostenible, equilibrado y participativo|6|49,2772|68,5258|32,9997|49,27|68,54|33,0|0,0142
+30/06/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|24|Revitalización y renovación urbana y rural con inclusión|12|31,8353|46,8276|24,1597|31,83|46,85|24,16|0,0224
+30/06/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|25|Aumento de la resiliencia al cambio climático y reducción de la vulnerabilidad|24|36,7316|50,8105|21,8962|36,73|50,83|21,88|0,0195
+30/06/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|26|Movilidad Sostenible|32|33,2048|49,0981|21,8786|33,24|49,12|21,86|0,0352
+30/06/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|27|Gestión del riesgo de desastres para un territorio seguro|5|33,3286|47,9307|22,1034|33,32|47,93|22,11|0,0086
+30/06/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|28|Reducción de emisiones y control del deterioro ambiental|9|44,4569|55,2338|25,8675|44,47|55,25|25,85|0,0175
+30/06/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|29|Servicios públicos inclusivos y sostenibles|11|39,5641|45,1609|23,3047|39,57|45,15|23,32|0,0153
+30/06/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|30|Atención del déficit social para un hábitat digno|7|11,2587|21,8041|11,2669|11,26|21,82|11,26|0,0159
+30/06/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|31|Acceso equitativo de vivienda urbana y rural|8|14,2189|30,5617|14,1968|14,22|30,57|14,18|0,0168
+30/06/2025|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|32|Gobierno abierto, íntegro, transparente y corresponsable|13|51,4412|66,3962|32,2809|51,46|66,39|32,27|0,0188
+30/06/2025|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|33|Fortalecimiento institucional para un gobierno confiable|25|53,5778|67,852|33,2944|53,59|67,83|33,32|0,0256
+30/06/2025|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|34|Talento Humano unido por la ciudadanía|1|17,39|58,7|29,35|17,39|58,7|29,35|0,0
+30/06/2025|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|35|Bogotá ciudad Inteligente|14|42,4908|53,7617|27,7733|42,51|53,79|27,76|0,0283
+30/06/2025|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|36|Innovación Pública para la generación de confianza ciudadana|8|23,5843|50,1373|24,9682|23,59|50,14|24,95|0,0182
+30/06/2025|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|37|Construyendo confianza con la región|1|80,0|80,0|40,0|80,0|80,0|40,0|0,0
+30/06/2025|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|38|Gestión eficiente de los ingresos y gastos enfocados en la confianza ciudadana|6|63,6126|77,6136|44,2816|63,62|77,62|44,28|0,0074
+30/06/2025|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|39|Camino hacia una democracia deliberativa con un gobierno cercano a la gente y con participación ciudadana|17|41,6629|55,4136|24,7188|41,67|55,42|24,72|0,0071
+30/09/2025|plan|17|Bogotá Camina Segura|||||425|61,3694|69,3008|35,4176|61,3695|69,300887|35,417319|0,0003
+30/09/2025|objetivo|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|||57|64,2226|72,7354|36,4372|64,222552|72,735643|36,437254|0,0002
+30/09/2025|objetivo|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|||100|67,2178|72,1969|35,1768|67,21784|72,196933|35,176255|0,0005
+30/09/2025|objetivo|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|||69|73,2582|79,83|47,5258|73,2583|79,83002|47,525658|0,0001
+30/09/2025|objetivo|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|||114|47,1602|57,6867|26,9234|47,160257|57,686887|26,92303|0,0004
+30/09/2025|objetivo|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|||85|73,0551|80,913|39,9202|73,055282|80,912226|39,920632|0,0008
+30/09/2025|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|01|Diálogo social y cultura ciudadana para la convivencia pacifica y la recuperación de la confianza|9|70,1178|80,8131|37,9088|70,117329|80,812776|37,908567|0,0005
+30/09/2025|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|02|Cero tolerancia a las violencias contra las mujeres y basadas en género|7|84,3789|85,2709|49,2654|84,378488|85,269967|49,26565|0,0009
+30/09/2025|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|03|Desmantelamiento de estructuras criminales y delincuenciales con mejores capacidades y activos tecnológicos|4|80,8767|82,8911|36,056|80,875765|82,890518|36,056|0,0009
+30/09/2025|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|04|Servicios centrados en la justicia|7|67,4437|71,2895|40,9665|67,443162|71,289342|40,966802|0,0005
+30/09/2025|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|05|Espacio público seguro e inclusivo|17|55,0994|67,3013|35,6841|55,099944|67,30215|35,684522|0,0008
+30/09/2025|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|06|Movilidad segura e inclusiva|13|75,676|80,7396|34,8517|75,67494|80,73919|34,850145|0,0016
+30/09/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|07|Bogotá, una ciudad con menos Pobreza|5|48,054|51,2885|22,6946|48,054262|51,287957|22,692086|0,0025
+30/09/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|08|Erradicación del hambre en Bogotá|7|73,1846|78,5423|43,9868|73,185672|78,541904|43,9875|0,0011
+30/09/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|09|Reducción de formas extremas de exclusión|5|79,7144|85,9259|49,4791|79,71534|85,925321|49,478582|0,0009
+30/09/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|10|Salud Pública Integrada e Integral|17|73,894|76,885|45,7447|73,894183|76,88481|45,743881|0,0008
+30/09/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|11|Salud con calidad y en el territorio|8|88,477|89,6179|42,2098|88,476589|89,61818|42,20978|0,0004
+30/09/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|12|Bogotá cuida a su gente|29|72,5191|78,4761|44,3992|72,519004|78,476502|44,399487|0,0004
+30/09/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|13|Bogotá, un territorio de paz y reconciliación en donde todos puedan volver a empezar|7|52,4873|57,5502|25,0889|52,486991|57,551154|25,088104|0,001
+30/09/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|14|Bogotá deportiva, recreativa, artística, patrimonial e intercultural|15|54,0086|73,7847|35,8334|54,008393|73,784198|35,83314|0,0005
+30/09/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|15|Bogotá protege todas las formas de vida|7|56,3067|68,9167|30,2838|56,306973|68,917127|30,284614|0,0008
+30/09/2025|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|16|Atención Integral a la Primera Infancia y Educación como Eje del Potencial Humano|24|81,2695|86,0571|56,885|81,26981|86,057383|56,884955|0,0003
+30/09/2025|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|17|Formación para el trabajo y acceso a oportunidades educativas|3|75,5414|87,8058|40,685|75,540592|87,804634|40,683761|0,0012
+30/09/2025|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|18|Ciencia, tecnología e innovación-CTel para desarrollar nuestro potencial y promover el de nuestros vecinos regionales|7|51,0643|61,738|20,757|51,064|61,737286|20,756493|0,0007
+30/09/2025|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|19|Desarrollo empresarial, productividad y empleo|15|35,9894|50,4379|23,4606|35,989379|50,438595|23,461089|0,0007
+30/09/2025|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|20|Promoción del emprendimiento formal, equitativo e incluyente|12|61,3218|69,3651|34,1205|61,322991|69,365466|34,12027|0,0012
+30/09/2025|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|21|Bogotá Ciudad Portuaria|4|70,0846|76,2683|40,514|70,084667|76,27|40,514|0,0017
+30/09/2025|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|22|Bogotá, una ciudad de puertas abiertas al mundo|4|74,2812|82,8564|40,2141|74,279469|82,854601|40,2137|0,0018
+30/09/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|23|Ordenamiento territorial sostenible, equilibrado y participativo|6|66,7847|79,5965|37,9906|66,784556|79,597475|37,989905|0,001
+30/09/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|24|Revitalización y renovación urbana y rural con inclusión|12|55,2955|63,0806|31,8055|55,295538|63,081164|31,804013|0,0015
+30/09/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|25|Aumento de la resiliencia al cambio climático y reducción de la vulnerabilidad|24|61,4083|70,1817|33,5749|61,407973|70,181868|33,575422|0,0005
+30/09/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|26|Movilidad Sostenible|32|42,7069|55,0746|24,8575|42,707015|55,07485|24,856664|0,0008
+30/09/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|27|Gestión del riesgo de desastres para un territorio seguro|5|57,2926|67,531|34,251|57,291998|67,532823|34,251257|0,0018
+30/09/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|28|Reducción de emisiones y control del deterioro ambiental|9|68,0585|73,9064|34,4497|68,058536|73,906247|34,449424|0,0003
+30/09/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|29|Servicios públicos inclusivos y sostenibles|11|62,1817|64,7962|36,7938|62,181664|64,795796|36,793618|0,0004
+30/09/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|30|Atención del déficit social para un hábitat digno|7|31,6029|41,2821|17,5636|31,603496|41,282589|17,564488|0,0009
+30/09/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|31|Acceso equitativo de vivienda urbana y rural|8|24,2205|37,2801|16,5964|24,220618|37,278258|16,596802|0,0018
+30/09/2025|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|32|Gobierno abierto, íntegro, transparente y corresponsable|13|73,4205|81,1641|40,0918|73,420217|81,16443|40,091818|0,0003
+30/09/2025|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|33|Fortalecimiento institucional para un gobierno confiable|25|70,1232|78,0441|38,0936|70,12289|78,04403|38,093482|0,0003
+30/09/2025|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|34|Talento Humano unido por la ciudadanía|1|95,65|97,83|48,91|95,652174|97,826087|48,913043|0,0039
+30/09/2025|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|35|Bogotá ciudad Inteligente|14|61,3465|67,2977|34,142|61,346023|67,29773|34,142347|0,0005
+30/09/2025|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|36|Innovación Pública para la generación de confianza ciudadana|8|56,7238|72,4052|35,7389|56,72406|72,405735|35,739728|0,0008
+30/09/2025|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|37|Construyendo confianza con la región|1|90,0|90,0|45,0|90,0|90,0|45,0|0,0
+30/09/2025|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|38|Gestión eficiente de los ingresos y gastos enfocados en la confianza ciudadana|6|52,2721|85,7833|48,146|52,272481|85,7814|48,146212|0,0019
+30/09/2025|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|39|Camino hacia una democracia deliberativa con un gobierno cercano a la gente y con participación ciudadana|17|56,976|69,6771|32,8062|56,976589|69,677516|32,805949|0,0006
+31/12/2025|plan|17|Bogotá Camina Segura|||||425|84,1014|86,4984|43,1683|84,101409|86,498417|43,168158|0,0001
+31/12/2025|objetivo|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|||57|85,825|90,2576|44,3059|85,824826|90,257802|44,306283|0,0004
+31/12/2025|objetivo|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|||100|88,7657|89,3327|42,4749|88,766064|89,332826|42,474591|0,0004
+31/12/2025|objetivo|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|||69|93,1948|95,9485|57,1799|93,194646|95,948372|57,179893|0,0002
+31/12/2025|objetivo|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|||114|72,7251|75,4402|33,4554|72,724862|75,440288|33,455032|0,0004
+31/12/2025|objetivo|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|||85|97,7848|98,2432|49,8545|97,785165|98,243139|49,854499|0,0004
+31/12/2025|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|01|Diálogo social y cultura ciudadana para la convivencia pacifica y la recuperación de la confianza|9|100,0|99,9404|48,2961|100,0|99,94045|48,295908|0,0002
+31/12/2025|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|02|Cero tolerancia a las violencias contra las mujeres y basadas en género|7|99,1069|98,6652|60,1629|99,106921|98,665183|60,163147|0,0002
+31/12/2025|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|03|Desmantelamiento de estructuras criminales y delincuenciales con mejores capacidades y activos tecnológicos|4|100,0|100,0|43,8676|100,0|100,0|43,86762|0,0
+31/12/2025|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|04|Servicios centrados en la justicia|7|81,5177|83,8238|43,9775|81,517963|83,824702|43,978437|0,0009
+31/12/2025|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|05|Espacio público seguro e inclusivo|17|77,8736|85,47|44,5729|77,873291|85,470118|44,573364|0,0005
+31/12/2025|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|06|Movilidad segura e inclusiva|13|99,9677|99,9681|41,4868|99,967666|99,968085|41,486796|0,0
+31/12/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|07|Bogotá, una ciudad con menos Pobreza|5|67,1287|68,007|30,17|67,12986|68,008304|30,167684|0,0023
+31/12/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|08|Erradicación del hambre en Bogotá|7|95,7249|95,7409|53,7899|95,726135|95,740049|53,790483|0,0012
+31/12/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|09|Reducción de formas extremas de exclusión|5|100,0|100,0|58,0723|100,0|100,0|58,073299|0,001
+31/12/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|10|Salud Pública Integrada e Integral|17|91,7051|90,4721|48,6863|91,705439|90,471887|48,685973|0,0003
+31/12/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|11|Salud con calidad y en el territorio|8|99,6544|99,7319|46,0831|99,654606|99,73136|46,084123|0,001
+31/12/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|12|Bogotá cuida a su gente|29|96,22|96,22|51,6222|96,22|96,22|51,621787|0,0004
+31/12/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|13|Bogotá, un territorio de paz y reconciliación en donde todos puedan volver a empezar|7|96,6394|97,3421|39,7746|96,63979|97,342624|39,775416|0,0008
+31/12/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|14|Bogotá deportiva, recreativa, artística, patrimonial e intercultural|15|99,8528|99,9264|49,6038|99,85282|99,92641|49,603341|0,0005
+31/12/2025|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|15|Bogotá protege todas las formas de vida|7|95,2938|97,4584|42,629|95,293333|97,4584|42,629694|0,0007
+31/12/2025|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|16|Atención Integral a la Primera Infancia y Educación como Eje del Potencial Humano|24|92,1514|95,9314|62,6515|92,1511|95,9311|62,651749|0,0003
+31/12/2025|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|17|Formación para el trabajo y acceso a oportunidades educativas|3|100,0|100,0|49,6066|100,0|100,0|49,604879|0,0017
+31/12/2025|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|18|Ciencia, tecnología e innovación-CTel para desarrollar nuestro potencial y promover el de nuestros vecinos regionales|7|100,0|100,0|45,8382|100,0|100,0|45,837965|0,0002
+31/12/2025|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|19|Desarrollo empresarial, productividad y empleo|15|70,9955|75,442|33,9595|70,995922|75,442446|33,959245|0,0004
+31/12/2025|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|20|Promoción del emprendimiento formal, equitativo e incluyente|12|89,611|89,6748|44,902|89,610702|89,674212|44,900272|0,0017
+31/12/2025|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|21|Bogotá Ciudad Portuaria|4|100,0|100,0|49,503|100,0|100,0|49,503|0,0
+31/12/2025|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|22|Bogotá, una ciudad de puertas abiertas al mundo|4|95,5201|95,5201|46,9823|95,521154|95,521154|46,978905|0,0034
+31/12/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|23|Ordenamiento territorial sostenible, equilibrado y participativo|6|100,0|100,0|50,4928|100,0|100,0|50,49338|0,0006
+31/12/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|24|Revitalización y renovación urbana y rural con inclusión|12|83,8033|94,7114|40,9326|83,8033|94,71092|40,932176|0,0005
+31/12/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|25|Aumento de la resiliencia al cambio climático y reducción de la vulnerabilidad|24|83,4313|84,1095|44,1947|83,431177|84,109546|44,195059|0,0004
+31/12/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|26|Movilidad Sostenible|32|68,7439|71,4325|29,4546|68,743623|71,43277|29,453894|0,0007
+31/12/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|27|Gestión del riesgo de desastres para un territorio seguro|5|58,6103|68,6266|35,2616|58,610718|68,627922|35,260685|0,0013
+31/12/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|28|Reducción de emisiones y control del deterioro ambiental|9|96,9946|97,6853|41,7517|96,995434|97,684793|41,751685|0,0008
+31/12/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|29|Servicios públicos inclusivos y sostenibles|11|71,82|71,82|38,3178|71,82|71,82|38,317407|0,0004
+31/12/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|30|Atención del déficit social para un hábitat digno|7|69,159|74,04|28,6102|69,158333|74,039333|28,610485|0,0007
+31/12/2025|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|31|Acceso equitativo de vivienda urbana y rural|8|55,8909|63,277|26,2636|55,88978|63,277445|26,262325|0,0013
+31/12/2025|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|32|Gobierno abierto, íntegro, transparente y corresponsable|13|98,0252|97,7758|47,8577|98,025108|97,775432|47,857735|0,0004
+31/12/2025|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|33|Fortalecimiento institucional para un gobierno confiable|25|98,7483|98,4942|50,6842|98,748854|98,494135|50,684103|0,0006
+31/12/2025|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|34|Talento Humano unido por la ciudadanía|1|100,0|100,0|50,0|100,0|100,0|50,0|0,0
+31/12/2025|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|35|Bogotá ciudad Inteligente|14|99,4181|99,5791|48,2916|99,418068|99,579114|48,292575|0,001
+31/12/2025|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|36|Innovación Pública para la generación de confianza ciudadana|8|100,0|100,0|49,6767|100,0|100,0|49,676272|0,0004
+31/12/2025|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|37|Construyendo confianza con la región|1|100,0|100,0|50,0|100,0|100,0|50,0|0,0
+31/12/2025|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|38|Gestión eficiente de los ingresos y gastos enfocados en la confianza ciudadana|6|71,03|86,1332|44,6128|71,030771|86,134246|44,614385|0,0016
+31/12/2025|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|39|Camino hacia una democracia deliberativa con un gobierno cercano a la gente y con participación ciudadana|17|90,7418|94,0875|45,0264|90,741852|94,0875|45,025533|0,0009
+31/03/2026|plan|17|Bogotá Camina Segura|||||425|37,2781|64,5396|48,9076|37,277995|64,539259|48,907666|0,0003
+31/03/2026|objetivo|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|||57|42,3064|67,2912|50,1325|42,305632|67,2906|50,132859|0,0008
+31/03/2026|objetivo|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|||100|44,7874|71,5348|53,5321|44,787089|71,535081|53,53187|0,0003
+31/03/2026|objetivo|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|||69|50,4821|75,7626|59,2039|50,481729|75,761921|59,203843|0,0007
+31/03/2026|objetivo|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|||114|22,0502|50,3821|37,836|22,050528|50,381517|37,83627|0,0006
+31/03/2026|objetivo|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|||85|33,4116|73,3201|56,1|33,412067|73,319452|56,099834|0,0006
+31/03/2026|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|01|Diálogo social y cultura ciudadana para la convivencia pacifica y la recuperación de la confianza|9|34,51|73,8363|54,5552|34,509736|73,83684|54,554899|0,0005
+31/03/2026|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|02|Cero tolerancia a las violencias contra las mujeres y basadas en género|7|76,6876|94,3435|75,9229|76,687622|94,343496|75,922553|0,0003
+31/03/2026|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|03|Desmantelamiento de estructuras criminales y delincuenciales con mejores capacidades y activos tecnológicos|4|56,6488|67,7144|49,0385|56,646453|67,71254|49,03849|0,0023
+31/03/2026|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|04|Servicios centrados en la justicia|7|49,2545|66,8081|46,0455|49,253342|66,806334|46,04526|0,0018
+31/03/2026|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|05|Espacio público seguro e inclusivo|17|35,4648|64,7196|49,8085|35,464663|64,719613|49,809174|0,0007
+31/03/2026|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|06|Movilidad segura e inclusiva|13|46,1203|73,2548|52,1692|46,11932|73,253917|52,169587|0,001
+31/03/2026|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|07|Bogotá, una ciudad con menos Pobreza|5|24,4818|52,6864|36,7189|24,481959|52,68706|36,718862|0,0007
+31/03/2026|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|08|Erradicación del hambre en Bogotá|7|30,1101|69,9552|57,2402|30,110172|69,957685|57,239283|0,0025
+31/03/2026|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|09|Reducción de formas extremas de exclusión|5|57,0739|82,326|65,6975|57,074764|82,327024|65,697289|0,001
+31/03/2026|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|10|Salud Pública Integrada e Integral|17|47,426|69,3112|59,7559|47,426066|69,310713|59,755097|0,0008
+31/03/2026|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|11|Salud con calidad y en el territorio|8|81,62|91,0402|68,1467|81,62|91,04037|68,146388|0,0003
+31/03/2026|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|12|Bogotá cuida a su gente|29|42,3631|73,942|58,7718|42,362674|73,942025|58,771675|0,0004
+31/03/2026|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|13|Bogotá, un territorio de paz y reconciliación en donde todos puedan volver a empezar|7|45,2906|66,2549|47,7775|45,290497|66,254716|47,778484|0,001
+31/03/2026|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|14|Bogotá deportiva, recreativa, artística, patrimonial e intercultural|15|18,2489|70,9444|54,2783|18,248701|70,94343|54,277572|0,001
+31/03/2026|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|15|Bogotá protege todas las formas de vida|7|21,071|67,7888|48,7681|21,069318|67,788678|48,767773|0,0017
+31/03/2026|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|16|Atención Integral a la Primera Infancia y Educación como Eje del Potencial Humano|24|67,1457|81,9105|67,9595|67,145524|81,909885|67,959355|0,0006
+31/03/2026|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|17|Formación para el trabajo y acceso a oportunidades educativas|3|25,2811|76,6897|58,7118|25,27998|76,692432|58,708462|0,0033
+31/03/2026|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|18|Ciencia, tecnología e innovación-CTel para desarrollar nuestro potencial y promover el de nuestros vecinos regionales|7|9,5134|60,7484|32,9975|9,512455|60,747163|32,99837|0,0012
+31/03/2026|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|19|Desarrollo empresarial, productividad y empleo|15|10,4901|50,553|38,2791|10,489418|50,552826|38,278992|0,0007
+31/03/2026|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|20|Promoción del emprendimiento formal, equitativo e incluyente|12|22,1379|63,4735|49,1791|22,13688|63,473278|49,179062|0,001
+31/03/2026|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|21|Bogotá Ciudad Portuaria|4|9,9786|68,2517|52,2794|9,9775|68,250949|52,279375|0,0011
+31/03/2026|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|22|Bogotá, una ciudad de puertas abiertas al mundo|4|29,1073|66,2297|49,1764|29,107963|66,227645|49,176809|0,0021
+31/03/2026|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|23|Ordenamiento territorial sostenible, equilibrado y participativo|6|29,2355|74,7397|58,0433|29,236402|74,738298|58,04359|0,0014
+31/03/2026|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|24|Revitalización y renovación urbana y rural con inclusión|12|26,3237|67,3022|46,8048|26,323184|67,301233|46,804505|0,001
+31/03/2026|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|25|Aumento de la resiliencia al cambio climático y reducción de la vulnerabilidad|24|33,1451|62,0089|47,7034|33,145394|62,008035|47,703385|0,0009
+31/03/2026|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|26|Movilidad Sostenible|32|17,4002|44,5971|33,5117|17,400442|44,596655|33,51215|0,0005
+31/03/2026|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|27|Gestión del riesgo de desastres para un territorio seguro|5|30,2928|58,3735|41,9229|30,29152|58,37216|41,922638|0,0013
+31/03/2026|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|28|Reducción de emisiones y control del deterioro ambiental|9|30,7758|64,5418|47,3859|30,776715|64,542058|47,386156|0,0009
+31/03/2026|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|29|Servicios públicos inclusivos y sostenibles|11|32,8467|55,4169|43,1235|32,847331|55,416026|43,123479|0,0009
+31/03/2026|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|30|Atención del déficit social para un hábitat digno|7|18,0015|48,6395|35,1339|18,002326|48,639279|35,133965|0,0008
+31/03/2026|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|31|Acceso equitativo de vivienda urbana y rural|8|9,6233|46,4244|29,1143|9,624474|46,424376|29,112613|0,0017
+31/03/2026|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|32|Gobierno abierto, íntegro, transparente y corresponsable|13|33,4319|70,9517|52,183|33,431076|70,951825|52,183291|0,0008
+31/03/2026|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|33|Fortalecimiento institucional para un gobierno confiable|25|42,4608|75,8452|58,8856|42,461615|75,845117|58,885185|0,0008
+31/03/2026|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|34|Talento Humano unido por la ciudadanía|1|0,0|66,67|50,0|0,0|66,666667|50,0|0,0033
+31/03/2026|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|35|Bogotá ciudad Inteligente|14|33,5218|76,3859|53,5807|33,521193|76,384299|53,581413|0,0016
+31/03/2026|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|36|Innovación Pública para la generación de confianza ciudadana|8|10,2372|64,3251|50,451|10,237636|64,324617|50,450726|0,0005
+31/03/2026|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|37|Construyendo confianza con la región|1|68,75|68,75|55,0|68,75|68,75|55,0|0,0
+31/03/2026|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|38|Gestión eficiente de los ingresos y gastos enfocados en la confianza ciudadana|6|20,3912|64,0786|48,441|20,390604|64,080847|48,441888|0,0022
+31/03/2026|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|39|Camino hacia una democracia deliberativa con un gobierno cercano a la gente y con participación ciudadana|17|36,5273|73,7192|54,1411|36,527271|73,71887|54,14128|0,0003
+30/06/2026|plan|17|Bogotá Camina Segura|||||425|51,2212|71,0886|53,3339|51,221142|71,088597|53,333776|0,0001
+30/06/2026|objetivo|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|||57|55,0451|74,8027|54,7747|55,045225|74,802698|54,774599|0,0001
+30/06/2026|objetivo|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|||100|58,6125|77,3994|57,77|58,612407|77,400002|57,769489|0,0006
+30/06/2026|objetivo|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|||69|63,8189|80,8022|62,755|63,818549|80,802063|62,755025|0,0004
+30/06/2026|objetivo|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|||114|37,7061|58,5935|43,3254|37,705931|58,593089|43,325286|0,0004
+30/06/2026|objetivo|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|||85|41,7425|74,3094|56,6369|41,743096|74,309507|56,637425|0,0006
+30/06/2026|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|01|Diálogo social y cultura ciudadana para la convivencia pacifica y la recuperación de la confianza|9|53,0225|80,5622|59,2116|53,022018|80,561687|59,212185|0,0006
+30/06/2026|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|02|Cero tolerancia a las violencias contra las mujeres y basadas en género|7|86,9491|97,0348|74,7793|86,949055|97,034807|74,778883|0,0004
+30/06/2026|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|03|Desmantelamiento de estructuras criminales y delincuenciales con mejores capacidades y activos tecnológicos|4|67,7773|75,1535|54,3753|67,777521|75,154913|54,37528|0,0014
+30/06/2026|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|04|Servicios centrados en la justicia|7|55,9523|69,2278|47,8756|55,951912|69,227021|47,874775|0,0008
+30/06/2026|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|05|Espacio público seguro e inclusivo|17|48,3429|73,0338|54,5199|48,342996|73,033213|54,519845|0,0006
+30/06/2026|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|06|Movilidad segura e inclusiva|13|63,6742|82,1366|58,4316|63,675223|82,137965|58,432046|0,0014
+30/06/2026|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|07|Bogotá, una ciudad con menos Pobreza|5|42,1688|60,2218|41,9382|42,16787|60,222096|41,936997|0,0012
+30/06/2026|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|08|Erradicación del hambre en Bogotá|7|63,3324|85,1576|69,3565|63,331862|85,159407|69,355232|0,0018
+30/06/2026|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|09|Reducción de formas extremas de exclusión|5|71,3745|88,6908|70,6321|71,373084|88,690295|70,632102|0,0014
+30/06/2026|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|10|Salud Pública Integrada e Integral|17|56,3989|72,6542|61,6311|56,398775|72,654187|61,631256|0,0002
+30/06/2026|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|11|Salud con calidad y en el territorio|8|82,93|91,8262|68,5955|82,93|91,82637|68,59496|0,0005
+30/06/2026|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|12|Bogotá cuida a su gente|29|57,4793|80,1461|63,5417|57,479078|80,147136|63,541228|0,001
+30/06/2026|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|13|Bogotá, un territorio de paz y reconciliación en donde todos puedan volver a empezar|7|51,7037|70,5772|50,6935|51,704018|70,576684|50,69403|0,0005
+30/06/2026|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|14|Bogotá deportiva, recreativa, artística, patrimonial e intercultural|15|42,2305|79,9704|61,1484|42,230907|79,970273|61,148785|0,0004
+30/06/2026|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|15|Bogotá protege todas las formas de vida|7|45,9461|77,9453|56,2589|45,947591|77,94697|56,259666|0,0017
+30/06/2026|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|16|Atención Integral a la Primera Infancia y Educación como Eje del Potencial Humano|24|79,2169|85,6528|70,8309|79,216363|85,652794|70,831046|0,0005
+30/06/2026|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|17|Formación para el trabajo y acceso a oportunidades educativas|3|34,9269|80,6802|61,5325|34,92697|80,682548|61,5311|0,0023
+30/06/2026|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|18|Ciencia, tecnología e innovación-CTel para desarrollar nuestro potencial y promover el de nuestros vecinos regionales|7|22,3765|67,3261|36,3282|22,3768|67,324799|36,328611|0,0013
+30/06/2026|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|19|Desarrollo empresarial, productividad y empleo|15|32,1126|64,6164|48,0794|32,11312|64,616729|48,079084|0,0005
+30/06/2026|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|20|Promoción del emprendimiento formal, equitativo e incluyente|12|47,6215|76,6565|60,0177|47,622516|76,657519|60,016975|0,001
+30/06/2026|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|21|Bogotá Ciudad Portuaria|4|33,5031|76,1704|58,2163|33,502|76,173521|58,21635|0,0031
+30/06/2026|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|22|Bogotá, una ciudad de puertas abiertas al mundo|4|50,5124|72,8771|54,6001|50,511795|72,875382|54,597859|0,0022
+30/06/2026|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|23|Ordenamiento territorial sostenible, equilibrado y participativo|6|57,6157|84,4813|65,7149|57,615998|84,482907|65,713208|0,0017
+30/06/2026|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|24|Revitalización y renovación urbana y rural con inclusión|12|40,1837|74,415|52,1887|40,183984|74,415646|52,18828|0,0006
+30/06/2026|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|25|Aumento de la resiliencia al cambio climático y reducción de la vulnerabilidad|24|49,6346|71,0117|53,8955|49,634697|71,012268|53,894874|0,0006
+30/06/2026|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|26|Movilidad Sostenible|32|30,5094|52,1759|38,2428|30,508957|52,175134|38,24298|0,0008
+30/06/2026|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|27|Gestión del riesgo de desastres para un territorio seguro|5|49,6833|68,7703|47,5864|49,68488|68,769066|47,587256|0,0016
+30/06/2026|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|28|Reducción de emisiones y control del deterioro ambiental|9|51,5025|75,1797|54,9839|51,50223|75,179365|54,984353|0,0005
+30/06/2026|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|29|Servicios públicos inclusivos y sostenibles|11|63,6825|65,1913|50,8615|63,681727|65,190211|50,862234|0,0011
+30/06/2026|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|30|Atención del déficit social para un hábitat digno|7|36,2789|57,8562|41,7758|36,279688|57,855944|41,775293|0,0008
+30/06/2026|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|31|Acceso equitativo de vivienda urbana y rural|8|28,3443|55,938|36,1896|28,343744|55,93766|36,188272|0,0013
+30/06/2026|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|32|Gobierno abierto, íntegro, transparente y corresponsable|13|60,3755|82,6853|61,0337|60,375543|82,685733|61,034345|0,0006
+30/06/2026|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|33|Fortalecimiento institucional para un gobierno confiable|25|49,6125|74,8208|57,7374|49,61246|74,820533|57,73735|0,0003
+30/06/2026|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|34|Talento Humano unido por la ciudadanía|1|2,17|67,39|50,54|2,173913|67,391304|50,543478|0,0039
+30/06/2026|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|35|Bogotá ciudad Inteligente|14|47,5622|82,5118|58,2103|47,56243|82,512245|58,210669|0,0004
+30/06/2026|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|36|Innovación Pública para la generación de confianza ciudadana|8|25,5754|70,3648|55,3813|25,574624|70,365792|55,380266|0,001
+30/06/2026|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|37|Construyendo confianza con la región|1|75,0|75,0|60,0|75,0|75,0|60,0|0,0
+30/06/2026|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|38|Gestión eficiente de los ingresos y gastos enfocados en la confianza ciudadana|6|41,5854|72,2506|54,3916|41,584642|72,250288|54,391812|0,0008
+30/06/2026|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|39|Camino hacia una democracia deliberativa con un gobierno cercano a la gente y con participación ciudadana|17|52,5858|80,2834|59,4816|52,585933|80,283095|59,481755|0,0003
+30/09/2026|plan|17|Bogotá Camina Segura|||||425|68,5793|80,5373|58,8876|68,579189|80,537337|58,887545|0,0001
+30/09/2026|objetivo|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|||57|72,5751|84,4638|60,6671|72,575363|84,463315|60,667228|0,0005
+30/09/2026|objetivo|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|||100|74,8468|84,6426|63,142|74,84664|84,642997|63,141105|0,0009
+30/09/2026|objetivo|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|||69|76,5074|86,0226|66,5935|76,507312|86,022356|66,59343|0,0002
+30/09/2026|objetivo|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|||114|56,7552|71,3576|49,1214|56,754902|71,357751|49,121807|0,0004
+30/09/2026|objetivo|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|||85|74,6465|89,7332|68,6723|74,646564|89,733779|68,67264|0,0006
+30/09/2026|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|01|Diálogo social y cultura ciudadana para la convivencia pacifica y la recuperación de la confianza|9|66,8588|85,8776|62,7831|66,858534|85,876768|62,782655|0,0008
+30/09/2026|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|02|Cero tolerancia a las violencias contra las mujeres y basadas en género|7|89,6155|97,9236|75,4451|89,615488|97,923618|75,445491|0,0004
+30/09/2026|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|03|Desmantelamiento de estructuras criminales y delincuenciales con mejores capacidades y activos tecnológicos|4|78,8967|82,5861|59,7033|78,896041|82,584737|59,703286|0,0014
+30/09/2026|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|04|Servicios centrados en la justicia|7|67,0021|77,61|52,8319|67,001053|77,608726|52,831056|0,0013
+30/09/2026|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|05|Espacio público seguro e inclusivo|17|69,4668|84,1856|60,9|69,467616|84,185655|60,900208|0,0008
+30/09/2026|programa|17|Bogotá Camina Segura|01|Bogotá avanza en su seguridad|06|Movilidad segura e inclusiva|13|81,4564|91,2378|64,7819|81,457012|91,236782|64,782316|0,001
+30/09/2026|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|07|Bogotá, una ciudad con menos Pobreza|5|53,2267|66,0181|45,8116|53,225726|66,019438|45,808913|0,0027
+30/09/2026|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|08|Erradicación del hambre en Bogotá|7|72,9465|87,0293|71,3738|72,945643|87,028906|71,373374|0,0009
+30/09/2026|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|09|Reducción de formas extremas de exclusión|5|85,1044|94,0728|74,8769|85,105648|94,074705|74,875441|0,0019
+30/09/2026|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|10|Salud Pública Integrada e Integral|17|65,6168|76,1387|64,8062|65,616751|76,138611|64,806526|0,0003
+30/09/2026|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|11|Salud con calidad y en el territorio|8|98,035|98,821|74,1818|98,035|98,821|74,181323|0,0005
+30/09/2026|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|12|Bogotá cuida a su gente|29|72,4798|86,892|68,7919|72,480192|86,892384|68,791726|0,0004
+30/09/2026|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|13|Bogotá, un territorio de paz y reconciliación en donde todos puedan volver a empezar|7|58,4073|75,1354|53,7706|58,407022|75,134679|53,770846|0,0007
+30/09/2026|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|14|Bogotá deportiva, recreativa, artística, patrimonial e intercultural|15|57,2027|85,2849|65,697|57,202198|85,284106|65,697082|0,0008
+30/09/2026|programa|17|Bogotá Camina Segura|02|Bogotá confía en su bien-estar|15|Bogotá protege todas las formas de vida|7|79,5682|91,5766|65,7935|79,568903|91,576258|65,793902|0,0007
+30/09/2026|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|16|Atención Integral a la Primera Infancia y Educación como Eje del Potencial Humano|24|85,7889|88,3792|73,3264|85,788665|88,378925|73,32627|0,0003
+30/09/2026|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|17|Formación para el trabajo y acceso a oportunidades educativas|3|64,8917|90,1086|68,0163|64,893896|90,111571|68,018429|0,003
+30/09/2026|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|18|Ciencia, tecnología e innovación-CTel para desarrollar nuestro potencial y promover el de nuestros vecinos regionales|7|50,1264|78,6226|42,5876|50,126182|78,621527|42,58767|0,0011
+30/09/2026|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|19|Desarrollo empresarial, productividad y empleo|15|51,9378|76,0872|57,2682|51,938978|76,087421|57,267192|0,0012
+30/09/2026|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|20|Promoción del emprendimiento formal, equitativo e incluyente|12|78,8731|90,3992|70,5843|78,872369|90,399603|70,584451|0,0007
+30/09/2026|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|21|Bogotá Ciudad Portuaria|4|57,0276|84,0979|64,1533|57,0265|84,096094|64,153325|0,0018
+30/09/2026|programa|17|Bogotá Camina Segura|03|Bogotá confía en su potencial|22|Bogotá, una ciudad de puertas abiertas al mundo|4|65,8616|78,4258|58,3854|65,863126|78,42815|58,382959|0,0024
+30/09/2026|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|23|Ordenamiento territorial sostenible, equilibrado y participativo|6|72,8192|89,2421|64,8352|72,818068|89,243216|64,835141|0,0011
+30/09/2026|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|24|Revitalización y renovación urbana y rural con inclusión|12|49,592|79,4104|55,6564|49,592871|79,409897|55,655343|0,0011
+30/09/2026|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|25|Aumento de la resiliencia al cambio climático y reducción de la vulnerabilidad|24|66,8149|79,9058|61,5815|66,81483|79,906739|61,580561|0,0009
+30/09/2026|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|26|Movilidad Sostenible|32|54,6391|67,739|43,6774|54,638661|67,73921|43,678439|0,001
+30/09/2026|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|27|Gestión del riesgo de desastres para un territorio seguro|5|54,7085|71,009|48,8719|54,708604|71,007623|48,87205|0,0014
+30/09/2026|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|28|Reducción de emisiones y control del deterioro ambiental|9|78,1409|88,924|64,9401|78,140463|88,923543|64,940293|0,0005
+30/09/2026|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|29|Servicios públicos inclusivos y sostenibles|11|71,3607|70,825|59,5218|71,360869|70,825269|59,522362|0,0006
+30/09/2026|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|30|Atención del déficit social para un hábitat digno|7|41,8564|70,0738|45,2569|41,856206|70,072914|45,256732|0,0009
+30/09/2026|programa|17|Bogotá Camina Segura|04|Bogotá ordena su territorio y avanza en su acción climática|31|Acceso equitativo de vivienda urbana y rural|8|68,4686|83,4057|52,343|68,468339|83,406646|52,343478|0,0009
+30/09/2026|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|32|Gobierno abierto, íntegro, transparente y corresponsable|13|78,7338|90,138|67,0757|78,733919|90,138368|67,075259|0,0004
+30/09/2026|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|33|Fortalecimiento institucional para un gobierno confiable|25|74,6221|89,7351|69,3789|74,622654|89,735309|69,37885|0,0006
+30/09/2026|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|34|Talento Humano unido por la ciudadanía|1|82,61|94,2|70,65|82,608696|94,202899|70,652174|0,0029
+30/09/2026|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|35|Bogotá ciudad Inteligente|14|64,4634|89,913|63,8012|64,463289|89,912864|63,801616|0,0004
+30/09/2026|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|36|Innovación Pública para la generación de confianza ciudadana|8|48,8103|78,9064|62,0333|48,809484|78,906061|62,032239|0,0011
+30/09/2026|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|37|Construyendo confianza con la región|1|81,25|81,25|65,0|81,25|81,25|65,0|0,0
+30/09/2026|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|38|Gestión eficiente de los ingresos y gastos enfocados en la confianza ciudadana|6|56,9846|78,2415|58,7797|56,983108|78,24128|58,778266|0,0015
+30/09/2026|programa|17|Bogotá Camina Segura|05|Bogotá confía en su gobierno|39|Camino hacia una democracia deliberativa con un gobierno cercano a la gente y con participación ciudadana|17|73,218|88,5576|68,7132|73,21826|88,556954|68,714371|0,0012

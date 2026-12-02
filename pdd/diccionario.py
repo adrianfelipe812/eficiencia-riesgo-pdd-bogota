@@ -13,11 +13,16 @@ MILL = "millones de pesos corrientes"
 
 M, A = "gold_meta_corte", "gold_actividad_corte"
 F, B = "gold_narrativa_fragmento", "gold_barrera_fragmento"
+I = "gold_indicador_corte"
+N = "gold_nivel_corte"
+SEG = "SEGPLAN (hoja SEGPLAN_Fisico)"
 
 DICCIONARIO = [
     # ---------------- gold_meta_corte ----------------
     (M, "fecha_corte", "Fecha del corte trimestral de seguimiento al que corresponde la fila.", "fecha", AP),
     (M, "vigencia", "Año al que pertenece el corte.", "año", CALC),
+    (M, "plan_codigo", "Código del Plan de Desarrollo en SEGPLAN (17 = Bogotá Camina Segura).", "código", SEG),
+    (M, "plan_nombre", "Nombre del Plan de Desarrollo.", "texto", SEG),
     (M, "objetivo_codigo", "Código del objetivo estratégico del Plan.", "código", AP),
     (M, "objetivo_nombre", "Nombre del objetivo estratégico.", "texto", AP),
     (M, "programa_codigo", "Código del programa.", "código", AP),
@@ -27,6 +32,10 @@ DICCIONARIO = [
     (M, "avance_vigencia", "Avance físico oficial de la meta frente a lo programado para el año del corte.", "% (puede superar 100)", AP),
     (M, "avance_transcurrido", "Avance físico oficial desde el inicio del Plan hasta el año del corte.", "%", AP),
     (M, "avance_plan", "Avance físico oficial frente a todo el cuatrienio.", "%", AP),
+    (M, "ponderacion_objetivo", "Peso del objetivo estratégico dentro del Plan (los cinco suman 1).", "proporción", SEG),
+    (M, "ponderacion_programa", "Peso del programa dentro de su objetivo (suman 1 en cada objetivo).", "proporción", SEG),
+    (M, "ponderacion_meta", "Peso de la meta dentro de su programa (suman 1 en cada programa).", "proporción", SEG),
+    (M, "peso_pdd", "Peso de la meta en el Plan: objetivo × programa × meta (las 425 suman 1). El avance de un grupo de metas es Σ peso · avance / Σ peso, como agrega la SDP.", "proporción", CALC),
     (M, "n_actividades", "Número de actividades de proyectos de inversión asociadas a la meta en ese corte.", "conteo", GI),
     (M, "n_entidades", "Número de entidades que aportan actividades a la meta.", "conteo", GI),
     (M, "n_actividades_programadas", "Actividades con magnitud física programada mayor que cero para el año.", "conteo", CALC),
@@ -127,6 +136,31 @@ DICCIONARIO = [
     (B, "categoria_nombre", "Nombre legible de la categoría.", "texto", NLP),
     (B, "es_barrera", "Falso solo para 'Avance programado para más adelante', que explica el avance pero no es un obstáculo.", "sí/no", NLP),
     (B, "frase_evidencia", "Primera frase del relato que activó la categoría. Permite comprobar la clasificación leyendo.", "texto", PDF),
+    # ---------------- gold_indicador_corte ----------------
+    (I, "fecha_corte", "Corte trimestral de seguimiento.", "fecha", AP),
+    (I, "meta_producto_codigo", "Meta producto a la que pertenece el indicador.", "código", AP),
+    (I, "indicador_codigo", "Código del indicador en SEGPLAN. Una meta puede tener más de un indicador (425 metas, 443 indicadores).", "código", AP),
+    (I, "indicador_nombre", "Qué mide el indicador.", "texto", AP),
+    (I, "avance_vigencia", "Avance físico oficial del indicador frente a lo programado para el año del corte.", "% (puede superar 100)", AP),
+    (I, "avance_transcurrido", "Avance físico oficial del indicador desde el inicio del Plan hasta el año del corte.", "%", AP),
+    (I, "avance_plan", "Avance físico oficial del indicador frente a todo el cuatrienio.", "%", AP),
+    # ---------------- gold_nivel_corte ----------------
+    (N, "fecha_corte", "Corte trimestral de seguimiento.", "fecha", AP),
+    (N, "nivel", "Nivel del Plan: plan, objetivo (objetivo estratégico) o programa.", "texto", CALC),
+    (N, "plan_codigo", "Código del Plan de Desarrollo.", "código", SEG),
+    (N, "plan_nombre", "Nombre del Plan de Desarrollo.", "texto", SEG),
+    (N, "objetivo_codigo", "Código del objetivo estratégico (vacío en el nivel plan).", "código", AP),
+    (N, "objetivo_nombre", "Nombre del objetivo estratégico.", "texto", AP),
+    (N, "programa_codigo", "Código del programa dentro de su objetivo (vacío en los niveles plan y objetivo).", "código", AP),
+    (N, "programa_nombre", "Nombre del programa.", "texto", AP),
+    (N, "n_metas", "Metas producto que forman el nivel en ese corte.", "metas", CALC),
+    (N, "avance_vigencia", "Avance de vigencia del nivel, ponderado con peso_pdd como la SDP.", "%", CALC),
+    (N, "avance_transcurrido", "Avance transcurrido del nivel, ponderado con peso_pdd.", "%", CALC),
+    (N, "avance_plan", "Avance del Plan (cuatrienio) del nivel, ponderado con peso_pdd.", "%", CALC),
+    (N, "avance_vigencia_oficial", "Avance de vigencia publicado por la SDP (solo cortes con el Excel de Avance del Plan en el repositorio).", "%", AP),
+    (N, "avance_transcurrido_oficial", "Avance transcurrido publicado por la SDP.", "%", AP),
+    (N, "avance_plan_oficial", "Avance del Plan publicado por la SDP.", "%", AP),
+    (N, "diferencia_max_puntos", "Mayor diferencia entre el avance ponderado y el oficial en los tres avances (vacío si no hay dato oficial).", "puntos", CALC),
 ]
 
 with open(RAIZ / "configs" / "barreras.yaml", encoding="utf-8") as _f:

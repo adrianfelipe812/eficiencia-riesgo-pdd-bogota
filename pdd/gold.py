@@ -5,6 +5,8 @@ Tablas:
   gold_actividad_corte        una fila por actividad y corte (lo físico y lo financiero del año en curso)
   gold_narrativa_fragmento    cada relato extraído de los PDF, con su clasificación
   gold_barrera_fragmento      cada barrera encontrada en un relato, con la frase que la sustenta
+  gold_indicador_corte        indicadores de cada meta por corte, con su avance oficial
+  gold_nivel_corte            avance ponderado del Plan, de cada objetivo y de cada programa, frente al oficial
   gold_catalogo_barreras      qué significa cada categoría de barrera
   gold_diccionario            qué significa cada columna
   gold_control_calidad        comprobaciones hechas al construir las tablas
@@ -23,6 +25,7 @@ from pdd.entidades import nombres_normalizados
 from pdd.modelo import (agregar_objetivos, asociacion_barreras_eficiencia, comparar_definiciones_riesgo,
                         entrenar_y_evaluar)
 from pdd.narrativas import extraer_narrativas
+from pdd.plan_niveles import NIVEL_OFICIAL, PONDERACION, avance_ponderado
 
 ID_ACTIVIDAD = ["entidad_codigo", "proyecto_codigo", "proyecto_actividad_codigo"]
 CLAVE_META = ["fecha_corte", "meta_producto_codigo"]
@@ -90,6 +93,53 @@ def tabla_actividad_corte(config: dict) -> pd.DataFrame:
     return t.sort_values(["fecha_corte", *ID_ACTIVIDAD]).reset_index(drop=True)
 
 
+def tabla_nivel_corte(config: dict, meta: pd.DataFrame) -> pd.DataFrame:
+    """Avance del Plan, de cada objetivo estratégico y de cada programa en cada corte, agregado como la SDP:
+    Σ peso_pdd · avance / Σ peso_pdd. Donde el repositorio tiene el Excel de Avance del Plan, se pone al lado
+    el dato oficial de la SDP y la diferencia (en puntos)."""
+    filas = []
+    niveles = [("plan", ["plan_codigo", "plan_nombre"]),
+               ("objetivo", ["plan_codigo", "plan_nombre", "objetivo_codigo", "objetivo_nombre"]),
+               ("programa", ["plan_codigo", "plan_nombre", "objetivo_codigo", "objetivo_nombre", "programa_codigo", "programa_nombre"])]
+    for nivel, claves in niveles:
+        for llave, g in meta.groupby(["fecha_corte", *claves], dropna=False):
+            fila = dict(zip(["fecha_corte", *claves], llave), nivel=nivel, n_metas=len(g))
+            for columna in ["avance_vigencia", "avance_transcurrido", "avance_plan"]:
+                valor = avance_ponderado(g, columna)
+                fila[columna] = None if valor is None else round(valor, 4)
+            filas.append(fila)
+    t = pd.DataFrame(filas)
+    for c in ["objetivo_codigo", "objetivo_nombre", "programa_codigo", "programa_nombre"]:
+        t[c] = t[c].fillna("")
+    oficial = leer_silver(config, NIVEL_OFICIAL)
+    oficial["fecha_corte"] = a_fecha(oficial["fecha_corte"])
+    clave = ["fecha_corte", "nivel", "objetivo_codigo", "programa_codigo"]
+    oficial = oficial[clave + ["avance_vigencia", "avance_transcurrido", "avance_plan"]]
+    for c in ["avance_vigencia", "avance_transcurrido", "avance_plan"]:
+        oficial[c] = a_numero(oficial[c])
+    t = t.merge(oficial.rename(columns={c: f"{c}_oficial" for c in ["avance_vigencia", "avance_transcurrido", "avance_plan"]}),
+                on=clave, how="left")
+    dif = pd.concat([(t[c] - t[f"{c}_oficial"]).abs() for c in ["avance_vigencia", "avance_transcurrido", "avance_plan"]], axis=1)
+    t["diferencia_max_puntos"] = dif.max(axis=1, skipna=False).round(4)
+    orden = ["fecha_corte", "nivel", "plan_codigo", "plan_nombre", "objetivo_codigo", "objetivo_nombre", "programa_codigo",
+             "programa_nombre", "n_metas", "avance_vigencia", "avance_transcurrido", "avance_plan", "avance_vigencia_oficial",
+             "avance_transcurrido_oficial", "avance_plan_oficial", "diferencia_max_puntos"]
+    t["_n"] = t["nivel"].map({"plan": 0, "objetivo": 1, "programa": 2})
+    return t.sort_values(["fecha_corte", "_n", "objetivo_codigo", "programa_codigo"])[orden].reset_index(drop=True)
+
+
+def tabla_indicador_corte(config: dict) -> pd.DataFrame:
+    """Indicadores de cada meta producto por corte (Avance del Plan, hoja Indicadores): permite
+    buscar y filtrar por indicador, y guarda su avance oficial."""
+    ind = leer_silver(config, "avance_plan/indicador.csv")
+    t = ind[["meta_producto_codigo", "indicador_codigo", "indicador_nombre"]].copy()
+    t.insert(0, "fecha_corte", a_fecha(ind["fecha_corte"]))
+    t["indicador_nombre"] = t["indicador_nombre"].str.strip()
+    for columna in ["avance_vigencia", "avance_transcurrido", "avance_plan"]:
+        t[columna] = a_numero(ind[columna])
+    return t.sort_values(["fecha_corte", "meta_producto_codigo", "indicador_codigo"]).reset_index(drop=True)
+
+
 def _resumen_actividades(act: pd.DataFrame) -> pd.DataFrame:
     """Lleva las actividades al nivel de meta y corte, sin repetir dinero."""
     vigentes = act[~act["fila_rezagada"]]
@@ -150,6 +200,15 @@ def tabla_meta_corte(config: dict, act: pd.DataFrame, fragmentos: pd.DataFrame,
     t.insert(1, "vigencia", t["fecha_corte"].dt.year)
     for columna in ["avance_vigencia", "avance_transcurrido", "avance_plan"]:
         t[columna] = a_numero(mp[columna])
+    # Plan y ponderaciones de la SDP (Silver: avance_plan/ponderacion.csv, de la hoja SEGPLAN_Fisico).
+    pond = leer_silver(config, PONDERACION)
+    pond = pond[["meta_producto_codigo", "plan_codigo", "plan_nombre", "ponderacion_objetivo",
+                 "ponderacion_programa", "ponderacion_meta", "peso_pdd"]].copy()
+    for columna in ["ponderacion_objetivo", "ponderacion_programa", "ponderacion_meta", "peso_pdd"]:
+        pond[columna] = a_numero(pond[columna])
+    t = t.merge(pond, on="meta_producto_codigo", how="left")
+    t.insert(2, "plan_codigo", t.pop("plan_codigo"))
+    t.insert(3, "plan_nombre", t.pop("plan_nombre"))
 
     t = t.merge(_resumen_actividades(act), on=CLAVE_META, how="left")
     t["tiene_datos_financieros"] = t["n_actividades"].notna()
@@ -168,8 +227,8 @@ def tabla_meta_corte(config: dict, act: pd.DataFrame, fragmentos: pd.DataFrame,
     return t.sort_values(CLAVE_META).reset_index(drop=True)
 
 
-def control_calidad(config: dict, act: pd.DataFrame, meta: pd.DataFrame, fragmentos: pd.DataFrame,
-                    extraccion: pd.DataFrame) -> pd.DataFrame:
+def control_calidad(config: dict, act: pd.DataFrame, meta: pd.DataFrame, fragmentos: pd.DataFrame, indicadores: pd.DataFrame,
+                    extraccion: pd.DataFrame, niveles: pd.DataFrame) -> pd.DataFrame:
     """Comprobaciones que deben cumplirse para confiar en las tablas. Cada una compara
     Gold contra una fuente independiente (Silver o el propio PDF)."""
     gi = leer_silver(config, "gestion_inversion/gestion_inversion.csv")
@@ -197,7 +256,19 @@ def control_calidad(config: dict, act: pd.DataFrame, meta: pd.DataFrame, fragmen
         ("Actividades: sin duplicados por actividad y corte", 0,
          int(act.duplicated(["fecha_corte", "vigencia", *ID_ACTIVIDAD]).sum())),
         ("Metas: mismas filas que Silver (meta x corte)", len(mp), len(meta)),
+        ("Indicadores: mismas filas que Silver (indicador x corte)", len(ind), len(indicadores)),
+        ("Indicadores: cada uno pertenece a una meta del mismo corte", True,
+         bool(indicadores.merge(meta[CLAVE_META], on=CLAVE_META, how="left", indicator=True)["_merge"].eq("both").all())),
         ("Metas: sin duplicados por meta y corte", 0, int(meta.duplicated(CLAVE_META).sum())),
+        ("Ponderación: cada meta de cada corte tiene su peso en el Plan (%)", 100.0,
+         round(100 * float(meta["peso_pdd"].notna().mean()), 2)),
+        ("Ponderación: los pesos de las metas suman 1 en cada corte", True,
+         bool((meta.groupby("fecha_corte")["peso_pdd"].sum() - 1).abs().lt(1e-6).all())),
+        # Tolerancia de redondeo: hasta junio de 2025 la SDP publicó los avances con dos decimales.
+        ("Niveles: cada corte tiene el avance oficial de la SDP por nivel (%)", 100.0,
+         round(100 * float(niveles["avance_vigencia_oficial"].notna().mean()), 2)),
+        ("Niveles: el avance ponderado reproduce el oficial de la SDP (diferencia < 0,05 puntos)", True,
+         bool(niveles["diferencia_max_puntos"].notna().any() and niveles["diferencia_max_puntos"].dropna().lt(0.05).all())),
         ("Metas: cada corte tiene las 425 metas producto", 425, int(meta.groupby("fecha_corte").size().min())),
         ("Dinero: recursos programados no cambian al agregar (millones)",
          round(float(vigentes["recursos_programados"].sum()), 2), round(float(meta["recursos_programados"].sum()), 2)),
@@ -234,6 +305,8 @@ DESCRIPCION_TABLAS = {
     "gold_actividad_corte": "Detalle. Una fila por actividad y corte, con lo programado y entregado del año en curso, el avance año por año del Plan y los compromisos en vigencias futuras.",
     "gold_narrativa_fragmento": "Cada relato 'Retrasos y soluciones' o 'Avances y Logros' leído del PDF, con su página y su clasificación.",
     "gold_barrera_fragmento": "Cada barrera detectada en un relato, con la frase exacta que la sustenta.",
+    "gold_indicador_corte": "Indicadores de cada meta producto por corte, con su avance oficial. Sirve para buscar y filtrar por indicador.",
+    "gold_nivel_corte": "Avance de vigencia, transcurrido y del Plan para el Plan, cada objetivo estratégico y cada programa, ponderado como la SDP, junto al dato oficial cuando está disponible.",
     "gold_catalogo_barreras": "Definición de cada categoría de barrera y las expresiones que se buscan.",
     "gold_diccionario": "Significado, unidad y origen de cada columna.",
     "gold_control_calidad": "Comprobaciones automáticas: deben decir 'Sí' en la columna 'cumple'.",
@@ -267,6 +340,8 @@ def construir_gold(config: dict, silencioso: bool = False) -> dict[str, pd.DataF
     print("2/5 Preparando actividades y metas...")
     act = tabla_actividad_corte(config)
     meta = tabla_meta_corte(config, act, fragmentos, barreras)
+    indicadores = tabla_indicador_corte(config)
+    niveles = tabla_nivel_corte(config, meta)
     print("    Estimando eficiencia DEA por grupos comparables...")
     puntajes, dea_grupo = calcular_dea(meta, config)
     meta = meta.merge(puntajes.drop(columns=["metas_en_grupo", "eficiencia_dea_con_giros"]), on=CLAVE_META, how="left")
@@ -284,9 +359,11 @@ def construir_gold(config: dict, silencioso: bool = False) -> dict[str, pd.DataF
         "gold_actividad_corte": act,
         "gold_narrativa_fragmento": fragmentos,
         "gold_barrera_fragmento": barreras,
+        "gold_indicador_corte": indicadores,
+        "gold_nivel_corte": niveles,
         "gold_catalogo_barreras": catalogo_barreras(),
         "gold_diccionario": pd.DataFrame(DICCIONARIO, columns=["tabla", "columna", "significado", "unidad", "origen"]),
-        "gold_control_calidad": control_calidad(config, act, meta, fragmentos, extraccion),
+        "gold_control_calidad": control_calidad(config, act, meta, fragmentos, indicadores, extraccion, niveles),
         "gold_auditoria_extraccion": extraccion,
         "gold_auditoria_nlp_resumen": auditoria_resumen,
         "gold_auditoria_nlp": auditoria_detalle,
@@ -296,7 +373,7 @@ def construir_gold(config: dict, silencioso: bool = False) -> dict[str, pd.DataF
         "gold_comparacion_riesgo": comparar_definiciones_riesgo(meta, config),
     }
     documentadas = {(d[0], d[1]) for d in DICCIONARIO}
-    sin_documentar = [(n, c) for n in list(tablas)[:4] for c in tablas[n].columns if (n, c) not in documentadas]
+    sin_documentar = [(n, c) for n in list(tablas)[:6] for c in tablas[n].columns if (n, c) not in documentadas]
     if sin_documentar:
         raise ValueError(f"Columnas sin entrada en el diccionario: {sin_documentar}")
 

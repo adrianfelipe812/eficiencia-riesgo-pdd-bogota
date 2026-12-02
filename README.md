@@ -56,7 +56,7 @@ Tarda unos minutos y termina con `REPRODUCIDO: todo coincide.` si:
 
 - los datos de entrada son exactamente los registrados en `data/FUENTES.csv`;
 - las 9 pruebas automáticas pasan;
-- las 20 tablas reconstruidas son iguales a las publicadas, columna por columna;
+- las 22 tablas reconstruidas son iguales a las publicadas, columna por columna;
 - la auditoría contra los Excel y PDF originales de la SDP no encuentra diferencias;
 - el tablero regenerado es igual al publicado.
 
@@ -67,6 +67,7 @@ Este procedimiento se probó en una copia limpia del repositorio, con un entorno
 | Comando | Qué hace |
 |---|---|
 | `python scripts/normalizar_entidades.py` | Normaliza las entidades en Silver a partir de `data/raw/Normalizacion_Entidades.xlsx` (antes de construir Gold) |
+| `python scripts/ponderar_plan.py` | Lleva a Silver las ponderaciones de la SDP (`data/raw/segplan/`) y el avance oficial por nivel del Plan (antes de construir Gold) |
 | `python scripts/construir_gold.py` | Regenera las tablas de `data/gold/` (sobrescribe las publicadas) |
 | `python scripts/auditar_gold.py` | Compara las tablas con los archivos originales de la SDP |
 | `python scripts/validar_muestra.py` | Compara una muestra de metas y actividades del tablero con los Excel originales del último corte (25 y 25 por defecto) |
@@ -111,11 +112,11 @@ Falta decidir qué hacer con las 5 de esas metas que **sí tienen recursos progr
 ```text
 configs/      pdd.yaml (parámetros), barreras.yaml (expresiones de cada barrera)
 pdd/          código: lectura de PDF, barreras, DEA, modelo, tablas Gold, auditoría
-scripts/      reproducir.py, construir_gold.py, auditar_gold.py, validar_muestra.py, normalizar_entidades.py, generar_tablero.py,
+scripts/      reproducir.py, construir_gold.py, auditar_gold.py, validar_muestra.py, normalizar_entidades.py, ponderar_plan.py, generar_tablero.py,
               construir_plantilla.py y los ajustes de diseño del tablero (ajustar_*.py)
 auditoria/    relatos leídos por una persona para medir el acierto del clasificador
-data/silver/  datos de entrada consolidados por el scraper, más las entidades normalizadas (entidades/)
-data/raw/     archivos originales de la SDP (PDF por entidad y Excel de los últimos cortes) y Normalizacion_Entidades.xlsx
+data/silver/  datos de entrada consolidados por el scraper, más las entidades normalizadas (entidades/) y las ponderaciones y niveles del Plan (avance_plan/ponderacion.csv y nivel_oficial.csv)
+data/raw/     archivos originales de la SDP (PDF por entidad y Excel de los últimos cortes) Normalizacion_Entidades.xlsx y el tablero SEGPLAN de septiembre de 2026 con las ponderaciones (segplan/)
 data/gold/    tablas resultantes
 tablero/      index.html (tablero final), plantilla_foco.html (diseño con ajustes) y plantilla_foco_base.html (diseño original)
 docs/         documentación para lectores no técnicos (incluye TABLERO.md)

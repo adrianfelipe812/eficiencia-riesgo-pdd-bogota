@@ -8,10 +8,10 @@ Bitácora del proyecto, escrita para quien conoce de indicadores pero no program
 |---|---|---|
 | Tema del repositorio | Abandono de clientes de un banco (ejercicio de curso) | Seguimiento del PDD "Bogotá Camina Segura" |
 | Datos | Un archivo de clientes bancarios | 425 metas producto en 9 cortes trimestrales (sep-2024 a sep-2026) |
-| Capa Gold | No existía | 20 tablas en CSV y un libro de Excel |
+| Capa Gold | No existía | 22 tablas en CSV y un libro de Excel |
 | Texto de los reportes | No se usaba | 3.991 relatos leídos de 4 PDF, cada uno con su página |
 | Barreras | No existían | 6 categorías, con la frase que sustenta cada una |
-| Verificación | Ninguna | 19 controles automáticos, auditoría contra los archivos originales y una medición del acierto con 180 relatos leídos |
+| Verificación | Ninguna | 25 controles automáticos, auditoría contra los archivos originales y una medición del acierto con 180 relatos leídos |
 | Documentación para no programadores | Ninguna | Guía, informe de auditoría y diccionario de 96 columnas |
 
 ## 2. Mejoras, una por una
@@ -138,6 +138,30 @@ El tablero adopta el diseño «Foco PDD» (Veeduría Distrital) y se ajusta con 
 ## 4e. Validación del tablero del 19 de noviembre de 2026
 
 Se agregó `scripts/validar_muestra.py`, que compara una muestra al azar de metas y actividades del tablero con los Excel originales de la SDP del último corte (ver [AUDITORIA.md](AUDITORIA.md), sección 5b). Con 25 metas y 25 actividades del corte 30/09/2026: 878 comprobaciones y ninguna diferencia, incluidos los porcentajes de las tarjetas, el dinero por meta, la entidad normalizada y la gráfica de avance por año de cada actividad.
+
+## 4f. Actualización del 23 de noviembre de 2026: señales, filtros y montos
+
+| Tema | Cambio |
+|---|---|
+| Señal prioritaria | Donde decía «Rezagada» aparece la señal más grave de la meta en el corte (Sin avance, Sobregirado, Sin compromiso, Rezagada, Avance bajo, Entregas pendientes, Comprometido sin producto o Giro lento), con su explicación. Usa la vara del tiempo y el umbral de 15 puntos de la Veeduría |
+| Filtros | Se suman Indicador (código y nombre) y Actividad. Nueva tabla Gold `gold_indicador_corte` (3.964 filas, 443 indicadores en el último corte) y dos controles de calidad (21 en total) |
+| Montos o porcentajes | Botón que muestra recursos comprometidos y girados en pesos, y cantidades entregadas, en lugar de porcentajes. Con todo el alcance: $32,2 billones comprometidos y $19,5 billones girados de $42,6 billones programados en 2026 |
+| Montos en tarjetas y gráficas | Recursos programados en su tarjeta; una nota discreta con la unidad (billones, miles de millones o millones) en lugar de repetirla en cada tarjeta; totales en pesos en las gráficas de evolución y dispersión; el número de las tarjetas se ajusta al ancho y no se sale |
+| Gráficas navegables | El histograma filtra la bandeja por tramo de avance; los puntos de evolución llevan al corte; las tarjetas de dinero ordenan la bandeja (`ajustar_navegacion.py`) |
+| Gráficas en pesos | Con el botón de montos, la evolución del alcance y el panel de dinero de la meta pasan a pesos (programado, comprometido y girado por corte), en pesos corrientes de cada año y con la nota de que comprometido y girado reinician cada enero (`ajustar_graficas_dinero.py`) |
+| Niveles del Plan | Filtros de Plan de desarrollo, objetivo estratégico y programa, en el orden del Plan y con «código · nombre». Tres tarjetas nuevas (avance de vigencia, transcurrido y del Plan) con el valor tal como está en el Excel de la SDP para el plan, el objetivo, el programa, la meta o el indicador elegido (68,58 %, 80,54 % y 58,89 % sin filtros); con filtros que la SDP no publica (sector, entidad, actividad) quedan en «—». Nueva tabla `gold_nivel_corte`, que además comprueba que las ponderaciones de la SDP reproducen sus cifras, y cuatro controles (25 en total) |
+| Excel de todos los cortes | Se descargaron de sdp.gov.co los siete Excel de Avance del Plan que faltaban (sep. 2024 a mar. 2026), registrados en `data/FUENTES.csv`. Las tarjetas de avance muestran el dato oficial en los nueve cortes |
+| Valores del Excel | Las tarjetas ya no muestran promedios simples que no están en ningún Excel: «Porcentaje programado» pasa a «Recursos programados» y girado y comprometido son total ÷ total programado (45,8 % y 75,6 % al 30/09/2026) |
+| Ficha técnica | Doce secciones con índice: guía de uso, fuentes y capas, cálculo de cada indicador, reglas de las señales y alarmas, alerta predictiva, decisiones del equipo con su porqué, limitaciones, glosario y preguntas frecuentes. Las cifras se leen de Gold |
+| Actividades | Entrega física en una sola columna (antes Programado, Entregado, % entregado y Estado); comprometido y girado con su % de lo programado. De 9 a 6 columnas |
+| Abrir una meta | Desde la dispersión, Actividades o un acceso directo, «Metas» muestra solo esa meta en lugar de resaltarla entre todas |
+| Diseño aprobado (2/12/2026) | La variante probada en `index2.html` pasa a ser el tablero principal (`ajustar_v2.py`) |
+| Avance con sector o entidad | Ya no queda en blanco: se calcula con las ponderaciones de la SDP y se indica que es un cálculo (la SDP no lo publica por sector ni entidad) |
+| Quitar un filtro | Arriba del panel de filtros, cada filtro activo tiene su «×» |
+| Enlace oficial SDP | Una sola vez, debajo del último archivo de descargas |
+| Limpiar filtros | Botón visible debajo de «Filtros» cuando hay filtros activos (`ajustar_limpiar.py`) |
+| Enlace oficial SDP | Abre la página oficial de seguimiento de la SDP, en vez de descargar el archivo directo |
+| Construcción | `construir_plantilla.py` comprueba que quedaron todos los ajustes y revisa la sintaxis del programa con Node |
 
 ## 5. Qué falta frente al anteproyecto
 
