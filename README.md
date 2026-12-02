@@ -1,4 +1,8 @@
 # Eficiencia técnica y riesgo de subejecución en el PDD "Bogotá Camina Segura"
+
+> **Tablero Foco PDD (entregable final):** https://adrianfelipe812.github.io/eficiencia-riesgo-pdd-bogota/
+>
+> Panorama del seguimiento, bandeja de metas para focalizar, detalle de actividades y ficha técnica, con los nueve cortes trimestrales oficiales de la SDP. Se abre en el navegador, también en el celular, y se actualiza solo cada vez que un cambio pasa la [revisión automática](docs/REVISION_AUTOMATICA.md) ([cómo se publica](docs/PUBLICACION_WEB.md)).
  
 Trabajo de grado de la Maestría en Ciencia de Datos, Universidad Santo Tomás.
 Equipo: Jhonatan Smith Doncel, Jorge Emmanuel Marín, Adrian Felipe Grateron. Director: Carlos Isaac Zainea.
