@@ -1,0 +1,64 @@
+# Publica el tablero en GitHub Pages cada vez que main pasa la revisión automática.
+# Solo publica versiones verificadas: espera a que «Revisión automática» termine bien en main.
+# Antes de la primera vez hay que activar Pages (Settings → Pages → Source: GitHub Actions).
+# Qué se publica y cómo activarlo: docs/PUBLICACION_WEB.md
+name: Publicar tablero en GitHub Pages
+
+on:
+  workflow_run:
+    workflows: ["Revisión automática"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:        # también se puede publicar a mano desde la pestaña «Actions»
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:                # una publicación a la vez; la más reciente gana
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  armar:
+    name: Armar el sitio
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Traer la versión que pasó la revisión
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+
+      - name: Armar el sitio (tablero y archivos que enlazan sus descargas)
+        run: |
+          mkdir -p _site/tablero _site/data/raw
+          cp tablero/index.html _site/tablero/index.html
+          # Los botones de descarga apuntan a ../data/raw/...; solo se publican esas dos carpetas.
+          cp -r data/raw/avance_plan data/raw/gestion_inversion _site/data/raw/
+          # La raíz del sitio lleva al tablero.
+          cat > _site/index.html <<'HTML'
+          <!doctype html>
+          <html lang="es"><head><meta charset="utf-8">
+          <meta http-equiv="refresh" content="0; url=tablero/">
+          <title>Foco PDD · Bogotá Camina Segura</title></head>
+          <body><p><a href="tablero/">Abrir el tablero Foco PDD</a></p></body></html>
+          HTML
+          touch _site/.nojekyll
+          du -sh _site
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  publicar:
+    name: Publicar
+    needs: armar
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}tablero/
+    steps:
+      - id: despliegue
+        uses: actions/deploy-pages@v4

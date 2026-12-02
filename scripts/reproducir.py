@@ -9,11 +9,15 @@ Hace cinco cosas y al final dice si todo coincide:
   3. Vuelve a construir todas las tablas en una carpeta temporal y las compara, columna
      por columna, con las publicadas en data/gold/.
   4. Repite la auditoría contra los archivos originales de la SDP.
-  5. Vuelve a generar el tablero y comprueba que es igual al publicado en tablero/index.html.
+  5. Vuelve a generar el tablero y comprueba que es igual al publicado en tablero/index.html (el HTML y
+     los datos ya descomprimidos: gzip no da los mismos bytes en Windows y en Linux).
 
 No modifica data/gold/. Para regenerar las tablas publicadas use scripts/construir_gold.py.
 """
+import base64
+import gzip
 import hashlib
+import re
 import shutil
 import subprocess
 import sys
@@ -81,6 +85,15 @@ def comparar_tablas() -> bool:
     return bien
 
 
+def tablero_comparable(ruta: Path) -> tuple[str, bytes]:
+    """El tablero sin su bloque de datos, y los datos ya descomprimidos. Se comparan así porque gzip no
+    produce los mismos bytes en todos los equipos (Python en Windows usa zlib-ng y en Linux zlib), aunque
+    los datos sean idénticos."""
+    html = ruta.read_text(encoding="utf-8").replace("\r\n", "\n")
+    m = re.search(r'(foco-pdd-payload" type="text/plain">)(.*?)(</script>)', html, re.S)
+    return html[:m.start(2)] + html[m.end(2):], gzip.decompress(base64.b64decode(m.group(2)))
+
+
 def ejecutar(comando: list[str]) -> tuple[bool, str]:
     r = subprocess.run([sys.executable, *comando], cwd=RAIZ, capture_output=True, text=True, encoding="utf-8",
                        errors="replace", env={**__import__("os").environ, "PYTHONIOENCODING": "utf-8"})
@@ -119,8 +132,7 @@ if __name__ == "__main__":
     print("5/5 Tablero")
     temporal = RAIZ / "tablero" / "_verificacion.html"
     ok, salida = ejecutar(["scripts/generar_tablero.py", str(temporal)])
-    limpio = lambda ruta: ruta.read_bytes().replace(b"\r\n", b"\n")
-    igual = ok and limpio(temporal) == limpio(RAIZ / "tablero" / "index.html")
+    igual = ok and tablero_comparable(temporal) == tablero_comparable(RAIZ / "tablero" / "index.html")
     temporal.unlink(missing_ok=True)
     print(f"   El tablero publicado {'corresponde' if igual else 'NO corresponde'} a las tablas")
     resultados["Tablero igual al publicado"] = igual

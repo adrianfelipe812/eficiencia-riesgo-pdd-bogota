@@ -19,6 +19,8 @@ El anteproyecto está en `Ante-proyecto-final.pdf`.
 | [docs/GUIA_GOLD_Y_NLP.md](docs/GUIA_GOLD_Y_NLP.md) | Qué contiene cada tabla y cómo se lee el texto de los reportes |
 | [docs/AUDITORIA.md](docs/AUDITORIA.md) | Cómo se verificó que los datos y la clasificación son confiables |
 | [docs/TABLERO.md](docs/TABLERO.md) | Cómo se usa el tablero, qué reglas aplica y cómo se reconstruye |
+| [docs/REVISION_AUTOMATICA.md](docs/REVISION_AUTOMATICA.md) | Qué revisa GitHub en cada PR y qué hacer si sale en rojo |
+| [docs/PUBLICACION_WEB.md](docs/PUBLICACION_WEB.md) | Publicación del tablero en GitHub Pages: qué se publica y cómo activarla |
 | [docs/DECISIONES_GRAFICAS.md](docs/DECISIONES_GRAFICAS.md) | Por qué cada gráfica del tablero es como es |
 | [docs/ACUERDOS_CON_LA_ENTIDAD.md](docs/ACUERDOS_CON_LA_ENTIDAD.md) | Decisiones que hay que acordar con quienes usarán las alertas, con espacio para registrarlas |
 | [docs/MEJORAS.md](docs/MEJORAS.md) | Qué se ha mejorado y qué falta (incluye la bitácora de actualizaciones) |
