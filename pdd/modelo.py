@@ -390,9 +390,12 @@ def entrenar_y_evaluar(meta: pd.DataFrame, config: dict, completo: bool = True) 
         pred["umbral_alerta_alta"] = cfg["alerta_alta"]
         pred["umbral_decision"] = round(umbral, 4)
         pred["explicacion"] = [_explicar(X_ult.iloc[k], contrib[k]) for k in range(len(X_ult))]
-        predicciones.append(pred.sort_values("probabilidad_riesgo", ascending=False))
+        # Orden determinista: a igual probabilidad, por código de meta (si no, el orden de los empates
+        # cambia entre equipos y la reproducción en otro sistema operativo da tablas «distintas»).
+        predicciones.append(pred.sort_values(["probabilidad_riesgo", "meta_producto_codigo"], ascending=[False, True],
+                                             kind="mergesort"))
         for k, codigo in enumerate(meta.loc[ultimo, "meta_producto_codigo"]):
-            for j in np.argsort(-np.abs(contrib[k]))[:5]:
+            for j in np.argsort(-np.abs(contrib[k]), kind="stable")[:5]:
                 explicaciones.append({"objetivo": objetivo, "meta_producto_codigo": codigo, "variable": columnas[j],
                                       "nombre": NOMBRES[columnas[j]], "valor": _valor_legible(columnas[j], X_ult.iloc[k, j]),
                                       "contribucion_log_odds": round(float(contrib[k, j]), 4),
@@ -400,7 +403,8 @@ def entrenar_y_evaluar(meta: pd.DataFrame, config: dict, completo: bool = True) 
 
     if not completo:
         return {"gold_modelo_metricas": pd.DataFrame(metricas)}
-    importancias = pd.DataFrame(importancias).sort_values(["objetivo", "importancia"], ascending=[True, False])
+    importancias = pd.DataFrame(importancias).sort_values(["objetivo", "importancia"], ascending=[True, False],
+                                                          kind="mergesort")
     return {"gold_modelo_particion": pd.DataFrame(particion), "gold_modelo_metricas": pd.DataFrame(metricas),
             "gold_modelo_importancia": importancias, "gold_modelo_calibracion": pd.DataFrame(calibracion),
             "gold_modelo_costos": pd.DataFrame(costos), "gold_modelo_explicacion": pd.DataFrame(explicaciones),
