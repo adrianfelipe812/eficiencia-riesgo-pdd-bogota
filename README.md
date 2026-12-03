@@ -1,5 +1,9 @@
 # Eficiencia técnica y riesgo de subejecución en el PDD "Bogotá Camina Segura"
 
+[![Actualizar cifras desde la SDP](https://img.shields.io/badge/%E2%96%B6%20Actualizar%20cifras-desde%20la%20SDP-0f766e?style=for-the-badge)](https://github.com/adrianfelipe812/eficiencia-riesgo-pdd-bogota/actions/workflows/actualizar_sdp.yml) [![Última actualización](https://github.com/adrianfelipe812/eficiencia-riesgo-pdd-bogota/actions/workflows/actualizar_sdp.yml/badge.svg)](https://github.com/adrianfelipe812/eficiencia-riesgo-pdd-bogota/actions/workflows/actualizar_sdp.yml)
+
+<sub>El botón abre el flujo «Actualizar desde la SDP»: allí, **Run workflow → Run workflow**. Busca cortes nuevos en sdp.gov.co y, si hay, regenera todo y abre un pull request para revisar. También corre solo cada lunes. Requiere permiso de escritura en el repositorio y que el PC ejecutor del equipo esté encendido ([cómo funciona](docs/ACTUALIZACION_AUTOMATICA.md)).</sub>
+
 > **Tablero Foco PDD (entregable final):** https://adrianfelipe812.github.io/eficiencia-riesgo-pdd-bogota/
 >
 > Panorama del seguimiento, bandeja de metas para focalizar, detalle de actividades y ficha técnica, con los nueve cortes trimestrales oficiales de la SDP. Se abre en el navegador, también en el celular, y se actualiza solo cada vez que un cambio pasa la [revisión automática](docs/REVISION_AUTOMATICA.md) ([cómo se publica](docs/PUBLICACION_WEB.md)).
