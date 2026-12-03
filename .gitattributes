@@ -7,3 +7,5 @@ data/**  -text
 # El tablero y sus plantillas tampoco: en Windows (por ejemplo, el PC ejecutor de la actualización
 # semanal) Git las pasaría a CRLF y cada actualización reescribiría el index.html completo.
 tablero/*.html -text
+# Los scripts de Windows (.cmd) necesitan CRLF para funcionar con doble clic.
+*.cmd    text eol=crlf
