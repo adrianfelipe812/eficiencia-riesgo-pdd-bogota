@@ -7,7 +7,7 @@ repositorio, en `pdd/sdp.py`.
 ## El ciclo completo
 
 ```text
-Cada lunes, 7:00 a. m.  ──►  GitHub Actions: «Actualizar desde la SDP»
+Cada lunes, 7:00 a. m.  ──►  GitHub Actions: «Actualizar desde la SDP» (en el PC ejecutor del equipo)
                               1. busca en sdp.gov.co los archivos del Plan BCS
                               2. descarga los de cortes nuevos (data/raw + FUENTES.csv)
                               3. los agrega a Silver
@@ -62,7 +62,38 @@ python scripts/actualizar_desde_sdp.py                 # descarga y regenera tod
 python scripts/validar_scraper.py                      # el scraper reproduce Silver
 ```
 
-También se puede lanzar el flujo a mano desde GitHub: **Actions → Actualizar desde la SDP → Run workflow**.
+También se puede lanzar el flujo a mano desde el botón «Actualizar cifras» del README, o en GitHub: **Actions → Actualizar desde la SDP → Run workflow**.
+
+## Dónde corre: un PC del equipo (la SDP bloquea a GitHub)
+
+La primera prueba en los servidores de GitHub mostró que **sdp.gov.co no responde desde fuera de Colombia**
+(IPv4 e IPv6 sin conexión; `Network is unreachable`). Por eso el flujo corre en un PC del equipo registrado como
+**ejecutor propio** («self-hosted runner»). El botón «Run workflow» se puede usar desde cualquier lugar, incluso el
+celular, pero el trabajo lo hace ese PC, que debe estar encendido y con internet. Si un lunes está apagado, el
+trabajo espera en cola y corre cuando el PC se conecte, o basta con usar el botón después.
+
+Sin ejecutor propio el flujo corre en GitHub y **falla en rojo en un minuto, diciendo que no hay conexión con la
+SDP**: nunca da un falso «sin cortes nuevos».
+
+### Instalarlo (una sola vez, unos 10 minutos, en Windows)
+
+Requisitos en el PC: Git para Windows (trae Git Bash) y conexión a internet. Python, Node y las librerías los
+instala el propio flujo.
+
+1. En GitHub: **Settings → Actions → Runners → New self-hosted runner**, sistema **Windows**, arquitectura **x64**.
+2. GitHub muestra unos comandos para PowerShell. Ejecútelos en orden en el PC, en una carpeta como `C:ctions-runner`:
+   descargan el ejecutor y lo registran con un código temporal que GitHub genera en esa misma página (no lo
+   comparta). Cuando pregunte si instalarlo como servicio, responda **Y**: así arranca solo al prender el PC.
+3. En GitHub: **Settings → Secrets and variables → Actions → pestaña Variables → New repository variable**:
+   nombre `EJECUTOR_SDP`, valor `self-hosted`.
+4. Pruebe con el botón del README: **Run workflow → Run workflow**. En la pestaña Actions debe aparecer
+   «1/3 Buscando publicaciones en sdp.gov.co… 16 archivos publicados».
+
+Para volver a correr en GitHub, borre la variable `EJECUTOR_SDP`.
+
+**Seguridad.** El repositorio es público. Este flujo solo se dispara por la programación semanal o por el botón
+(que exige permiso de escritura); nunca por pull requests, de modo que el código de un tercero no llega a ejecutarse
+en el PC del equipo. La revisión automática de los PR sigue corriendo en los servidores de GitHub.
 
 ## Requisito en GitHub (una sola vez)
 

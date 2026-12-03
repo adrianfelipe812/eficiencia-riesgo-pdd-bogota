@@ -3,6 +3,11 @@
 # request para que el equipo lo revise. Al hacer el merge, la revisión automática corre en main y la página
 # de GitHub Pages se publica sola. Si no hay nada nuevo, termina sin cambiar nada.
 # Detalle: docs/ACTUALIZACION_AUTOMATICA.md
+#
+# sdp.gov.co no responde a los servidores de GitHub (están fuera de Colombia). Por eso el trabajo corre en un
+# PC del equipo registrado como ejecutor propio («self-hosted runner»): basta con crear la variable del
+# repositorio EJECUTOR_SDP = self-hosted. Sin esa variable corre en GitHub y falla avisando que no hay conexión.
+# Este flujo no se dispara con pull requests, así que el código de terceros nunca llega a ese PC.
 name: Actualizar desde la SDP
 
 on:
@@ -21,8 +26,11 @@ concurrency:
 jobs:
   actualizar:
     name: Buscar cortes nuevos y proponer la actualización
-    runs-on: ubuntu-latest
-    timeout-minutes: 60
+    runs-on: ${{ vars.EJECUTOR_SDP || 'ubuntu-latest' }}
+    timeout-minutes: 90
+    defaults:
+      run:
+        shell: bash      # también en Windows (Git Bash)
     env:
       PYTHONIOENCODING: utf-8
     steps:
