@@ -320,7 +320,8 @@ DESCRIPCION_TABLAS = {
     "gold_modelo_importancia": "Qué variables pesan más en el modelo integrado.",
     "gold_prediccion_riesgo": "Alerta para el corte más reciente: probabilidad de rezago de cada meta en el corte siguiente.",
     "gold_modelo_calibracion": "Confiabilidad de las probabilidades: en cada décimo de metas, la probabilidad media frente a la proporción que de verdad se rezagó.",
-    "gold_modelo_costos": "Qué pasaría con otras razones de costo entre omitir un rezago y dar una falsa alarma.",
+    "gold_modelo_linea_base": "¿El modelo le gana a la respuesta obvia? En los cortes de prueba, el modelo frente a la persistencia («la rezagada hoy seguirá rezagada»), el orden por avance actual y la regla combinada, separando rezagos persistentes y nuevos, con intervalos de confianza.",
+    "gold_modelo_costos":"Qué pasaría con otras razones de costo entre omitir un rezago y dar una falsa alarma.",
     "gold_modelo_explicacion": "Para cada meta del último corte, las cinco variables que más suben o bajan su riesgo (SHAP).",
     "gold_comparacion_riesgo": "Nueve variantes de la definición de rezago, comparadas por validez y por capacidad de anticipación.",
 }

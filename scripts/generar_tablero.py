@@ -177,7 +177,13 @@ def datos_ficha() -> dict:
     pred = leer("gold_prediccion_riesgo")
     pred = pred[pred["objetivo"] == "riesgo_relativo_siguiente"]
     control = leer("gold_control_calidad")
+    lineas = leer("gold_modelo_linea_base").set_index("metodo")
+    pers, mod = lineas.loc["Persistencia (rezagada hoy)"], lineas.loc["Modelo integrado"]
     return {
+        "base": {"precision": num(100 * pers.precision, 1), "sensibilidad": num(100 * pers.sensibilidad, 1),
+                 "costo": int(pers.costo_total), "costo_modelo": int(mod.costo_total),
+                 "pct_persistentes": round(100 * pers.rezagos_persistentes / (pers.rezagos_persistentes + pers.rezagos_nuevos)),
+                 "nuevos": int(pers.rezagos_nuevos), "nuevos_modelo": int(mod.nuevos_detectados)},
         "modelo": {"variables": int(integrado.n_variables), "algoritmo": integrado.algoritmo_elegido,
                    "calibracion": integrado.calibracion, "pr_auc": num(integrado.pr_auc_prueba, 3),
                    "pr_auc_base": num(base.pr_auc_prueba, 3), "pr_auc_azar": num(integrado.pr_auc_al_azar, 3),

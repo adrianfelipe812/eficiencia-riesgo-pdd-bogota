@@ -8,7 +8,7 @@ Bitácora del proyecto, escrita para quien conoce de indicadores pero no program
 |---|---|---|
 | Tema del repositorio | Abandono de clientes de un banco (ejercicio de curso) | Seguimiento del PDD "Bogotá Camina Segura" |
 | Datos | Un archivo de clientes bancarios | 425 metas producto en 9 cortes trimestrales (sep-2024 a sep-2026) |
-| Capa Gold | No existía | 22 tablas en CSV y un libro de Excel |
+| Capa Gold | No existía | 23 tablas en CSV y un libro de Excel |
 | Texto de los reportes | No se usaba | 3.991 relatos leídos de 4 PDF, cada uno con su página |
 | Barreras | No existían | 6 categorías, con la frase que sustenta cada una |
 | Verificación | Ninguna | 25 controles automáticos, auditoría contra los archivos originales y una medición del acierto con 180 relatos leídos |

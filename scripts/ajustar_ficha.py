@@ -52,7 +52,7 @@ CONTENIDO = [
         {"tabla": {"cab": ["Capa", "Qué contiene"], "filas": [
             ["Bronze (originales)", "Excel de Avance del Plan de los {ncortes} cortes (hojas PlanDesarrollo, ObjetivoEstratégico, Programa, MetaProducto e Indicadores); Excel de Gestión-Inversión; PDF «Reporte de gestión e inversión por entidad»; tablero SEGPLAN de septiembre de 2026 (ponderaciones); tabla de normalización de entidades."],
             ["Silver (limpios)", "Una tabla por fuente con todos los cortes apilados, códigos como texto (sin perder ceros) y vacíos que no se vuelven cero."],
-            ["Gold (analíticos)", "22 tablas: meta por corte, actividad por corte, indicador, niveles del Plan, relatos, barreras, eficiencia, modelo y controles. {controles_ok} de {controles} controles de calidad cumplidos."],
+            ["Gold (analíticos)", "23 tablas: meta por corte, actividad por corte, indicador, niveles del Plan, relatos, barreras, eficiencia, modelo y controles. {controles_ok} de {controles} controles de calidad cumplidos."],
         ]}},
         {"tabla": {"cab": ["Fuente", "Se usa para"], "filas": [
             ["Avance del Plan (Excel SDP)", "Avance de vigencia, transcurrido y del Plan de cada nivel, meta e indicador, tal como lo publica la SDP."],
@@ -103,6 +103,7 @@ CONTENIDO = [
             ["Niveles", "Alta: probabilidad ≥ {m_alta} %. Media: entre {m_umbral} % y {m_alta} %. Baja: por debajo de {m_umbral} %."],
             ["Desempeño (cortes de prueba)", "Precisión {m_precision} % y sensibilidad {m_sensibilidad} %: detectó {m_detectados} rezagos, omitió {m_omitidos} y dio {m_falsas} falsas alarmas."],
             ["Frente al azar", "PR-AUC {m_pr_auc}, frente a {m_pr_auc_azar} al azar y {m_pr_auc_base} con solo variables financieras."],
+            ["Frente a la regla simple", "La regla «la meta rezagada hoy seguirá rezagada» rinde igual o mejor: precisión {b_precision} %, sensibilidad {b_sensibilidad} % y costo {b_costo}, frente a {b_costo_modelo} del modelo (diferencia no verificable). El {b_pct_persistentes} % de los rezagos del corte siguiente ya estaban rezagados; de los {b_nuevos} rezagos nuevos, el modelo anticipa {b_nuevos_modelo}. El modelo aporta probabilidades calibradas y explicaciones, no más aciertos."],
         ]}},
         {"ul": [
             "**Sin alerta en metas sin compromiso.** Si en el último corte una meta tiene 0 % comprometido (o sin dato) y ningún compromiso en vigencias futuras, no se muestra alerta ni probabilidad: si no se comprometió nada, no hay compromiso que vigilar. Se indica en el detalle de la meta.",
@@ -146,6 +147,7 @@ CONTENIDO = [
             "**El corte más reciente no tiene relatos** si la SDP aún no ha publicado el PDF por entidad; el tablero lo indica y ofrece ir al último corte con relatos.",
             "**En diciembre** casi todas las metas llegan a 100 % y la eficiencia DEA distingue poco.",
             "**El modelo es provisional:** la definición de rezago y la razón de costos deben acordarse con la entidad.",
+            "**El modelo no supera a la regla de persistencia** («rezagada hoy, rezagada mañana»): el avance actual concentra casi toda la información. Anticipar los rezagos nuevos sigue siendo una pregunta abierta.",
             "**Pendiente por validar:** 5 metas con recursos programados pero sin comprometer (2023, 2065, 2150, 2216 y 2218) quedan sin alerta por la regla de «sin compromiso».",
         ]},
     ]},
@@ -234,6 +236,7 @@ def utilidades() -> str:
         'ncortes:f.cortes.length,cortes:[...f.cortes].sort().map(fl).join(", "),relatos:Object.keys(f.relatos).sort().map(fl).join(", ")||"ninguno",'
         'acierto_problema:Ne(f.acierto.problema),acierto_categoria:Ne(f.acierto.categoria),controles_ok:c[0],controles:c[1]};'
         'for(let[k,x]of Object.entries(m))v["m_"+k]=typeof x==="number"?x.toLocaleString("es-CO"):x;'
+        'for(let[k,x]of Object.entries(f.ficha?.base||{}))v["b_"+k]=typeof x==="number"?x.toLocaleString("es-CO"):x;'
         'let ir=id=>document.getElementById("fi-"+id)?.scrollIntoView({behavior:"smooth",block:"start"});'
         'return(0,u.jsxs)("div",{className:"enc-ficha",children:[(0,u.jsxs)("nav",{className:"enc-fi-ind","aria-label":"\\xCDndice de la ficha",children:['
         '(0,u.jsx)("p",{children:"Contenido"}),...encFichaC.map((s,i)=>(0,u.jsx)("button",{type:"button",onClick:()=>ir(s.id),children:`${i+1}. ${s.t}`},s.id))]}),'

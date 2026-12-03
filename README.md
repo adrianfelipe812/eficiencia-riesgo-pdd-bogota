@@ -58,7 +58,7 @@ Tarda unos minutos y termina con `REPRODUCIDO: todo coincide.` si:
 
 - los datos de entrada son exactamente los registrados en `data/FUENTES.csv`;
 - las 9 pruebas automáticas pasan;
-- las 22 tablas reconstruidas son iguales a las publicadas, columna por columna;
+- las 23 tablas reconstruidas son iguales a las publicadas, columna por columna;
 - la auditoría contra los Excel y PDF originales de la SDP no encuentra diferencias;
 - el tablero regenerado es igual al publicado.
 
