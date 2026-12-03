@@ -81,7 +81,7 @@ Requisitos en el PC: Git para Windows (trae Git Bash) y conexión a internet. Py
 instala el propio flujo.
 
 1. En GitHub: **Settings → Actions → Runners → New self-hosted runner**, sistema **Windows**, arquitectura **x64**.
-2. GitHub muestra unos comandos para PowerShell. Ejecútelos en orden en el PC, en una carpeta como `C:ctions-runner`:
+2. GitHub muestra unos comandos para PowerShell. Ejecútelos en orden en el PC, en una carpeta como `C:\actions-runner`:
    descargan el ejecutor y lo registran con un código temporal que GitHub genera en esa misma página (no lo
    comparta). Cuando pregunte si instalarlo como servicio, responda **Y**: así arranca solo al prender el PC.
 3. En GitHub: **Settings → Secrets and variables → Actions → pestaña Variables → New repository variable**:
@@ -90,6 +90,20 @@ instala el propio flujo.
    «1/3 Buscando publicaciones en sdp.gov.co… 16 archivos publicados».
 
 Para volver a correr en GitHub, borre la variable `EJECUTOR_SDP`.
+
+### Encenderlo y actualizar con un doble clic
+
+Si el ejecutor no quedó instalado como servicio, se apaga al reiniciar el PC. En la raíz del proyecto está
+**`Actualizar cifras.cmd`**. Con un doble clic:
+
+1. si el ejecutor no está encendido, lo abre en una ventana aparte («Ejecutor GitHub - no cerrar»), con Git
+   Bash en el PATH, que el flujo necesita;
+2. lanza el flujo «Actualizar desde la SDP» (con GitHub CLI, `gh`; si no está instalado, abre la página del
+   flujo para pulsar **Run workflow**);
+3. abre la página del flujo para ver el avance.
+
+Supone que el ejecutor está en `C:\actions-runner`, como en el paso 2. Para tenerlo a mano: clic derecho →
+**Enviar a → Escritorio (crear acceso directo)**.
 
 **Seguridad.** El repositorio es público. Este flujo solo se dispara por la programación semanal o por el botón
 (que exige permiso de escritura); nunca por pull requests, de modo que el código de un tercero no llega a ejecutarse
