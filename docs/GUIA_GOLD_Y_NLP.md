@@ -136,6 +136,7 @@ Todas están en `data/gold/`, en CSV y reunidas en el libro `gold_pdd.xlsx` (una
 | `gold_prediccion_riesgo` | Una meta en el último corte | 850 | Probabilidad de rezago y nivel de alerta (una fila por cada definición de riesgo) |
 | `gold_comparacion_riesgo` | Una variante de la definición de rezago | 9 | Sustento de la definición elegida |
 | `gold_modelo_calibracion` | Un décimo de metas, ordenadas por riesgo | 40 | Si la probabilidad anunciada coincide con lo que pasó |
+| `gold_modelo_linea_base` | Un método de alerta en los cortes de prueba | 4 | El modelo frente a la persistencia («rezagada hoy, rezagada mañana»), el orden por avance actual y la regla combinada, con rezagos persistentes y nuevos por separado e intervalos de confianza |
 | `gold_modelo_costos` | Una razón de costo entre omitir un rezago y una falsa alarma | 10 | Cómo cambian las alertas según esa razón |
 | `gold_modelo_explicacion` | Una variable de una meta del último corte | 4.250 | Las cinco variables que más suben o bajan el riesgo de cada meta (SHAP) |
 

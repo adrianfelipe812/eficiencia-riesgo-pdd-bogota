@@ -235,6 +235,76 @@ def _explicar(valores: pd.Series, contribuciones: np.ndarray, n: int = 3) -> str
                      f"({'sube' if contribuciones[i] > 0 else 'baja'} el riesgo)" for i in orden)
 
 
+def _comparar_lineas_base(meta: pd.DataFrame, pru: pd.Series, y_p: np.ndarray, p: np.ndarray, p_sin: np.ndarray,
+                          umbral: float, objetivo: str, config: dict, remuestras: list) -> pd.DataFrame:
+    """¿El modelo le gana a la respuesta obvia? En los cortes de prueba compara el modelo integrado con:
+
+      - Persistencia: «la meta que hoy está rezagada seguirá rezagada» (en_rezago_actual = 1).
+      - Avance actual: ordenar las metas por su avance frente a las de su mismo grupo (la versión continua
+        de la persistencia, para medir el orden con PR-AUC).
+      - Combinada: alertar si la meta está rezagada hoy O el modelo la alerta.
+
+    Separa los rezagos del corte siguiente en «persistentes» (ya estaban rezagadas) y «nuevos» (hoy no lo
+    están): la persistencia, por definición, no puede anticipar ninguno de los nuevos. Las diferencias del
+    modelo frente a las líneas base llevan un intervalo de confianza del 95 % con las mismas remuestras
+    (2.000) que el resto de la evaluación."""
+    c_fn, c_fp = config["modelo"]["costo_rezago_no_detectado"], config["modelo"]["costo_falsa_alarma"]
+    t = meta.loc[pru].copy()
+    hoy = (t["en_rezago_actual"] == 1).to_numpy()
+    grupo = ["fecha_corte", *config["riesgo"]["grupo_relativo"]]
+    # Puntaje del avance actual: 1 = el menor avance de su grupo en el corte, 0 = el mayor.
+    puntaje_avance = (1 - t.groupby(grupo)["avance_vigencia"].rank(pct=True, method="average")).fillna(1).to_numpy()
+    alerta_modelo = p >= umbral
+    metodos = [
+        ("Persistencia (rezagada hoy)", "Alerta si la meta ya está en el 20 % más bajo de su tipo en este corte.", hoy, hoy.astype(float)),
+        ("Avance actual frente a su tipo", "Ordena las metas de menor a mayor avance dentro de su tipo; alerta las mismas que la persistencia.", hoy, puntaje_avance),
+        ("Modelo integrado", f"Alerta si la probabilidad calibrada es de {umbral:.1%} o más (umbral por costos).", alerta_modelo, p_sin),
+        ("Combinada (rezagada hoy o alerta del modelo)", "Alerta si cumple cualquiera de las dos.", hoy | alerta_modelo, np.maximum(hoy, p_sin)),
+    ]
+    nuevos, persistentes = (y_p == 1) & ~hoy, (y_p == 1) & hoy
+    filas = []
+    for nombre, descripcion, alerta, puntaje in metodos:
+        filas.append({
+            "objetivo": objetivo, "metodo": nombre, "descripcion": descripcion,
+            "metas_senaladas": int(alerta.sum()), "rezagos_detectados": int((alerta & (y_p == 1)).sum()),
+            "rezagos_omitidos": int((~alerta & (y_p == 1)).sum()), "falsas_alarmas": int((alerta & (y_p == 0)).sum()),
+            "precision": round(precision_score(y_p, alerta, zero_division=0), 3),
+            "sensibilidad": round(recall_score(y_p, alerta), 3), "costo_total": costo_total(y_p, alerta, c_fn, c_fp),
+            "pr_auc": round(average_precision_score(y_p, puntaje), 3),
+            "rezagos_persistentes": int(persistentes.sum()), "persistentes_detectados": int((alerta & persistentes).sum()),
+            "rezagos_nuevos": int(nuevos.sum()), "nuevos_detectados": int((alerta & nuevos).sum()),
+            "sensibilidad_nuevos": round(float((alerta & nuevos).sum() / max(1, nuevos.sum())), 3),
+            "falsas_alarmas_entre_no_rezagadas_hoy": int((alerta & ~hoy & (y_p == 0)).sum()),
+            "pr_auc_entre_no_rezagadas_hoy": round(average_precision_score(y_p[~hoy], puntaje[~hoy]), 3),
+        })
+    tabla = pd.DataFrame(filas)
+    tabla["pr_auc_entre_no_rezagadas_hoy_al_azar"] = round(float(y_p[~hoy].mean()), 3)
+
+    # Intervalos: diferencias del modelo frente a las líneas base, remuestreando las metas de prueba.
+    def ic(valores):
+        bajo, alto = np.percentile(valores, [2.5, 97.5])
+        return round(float(np.mean(valores)), 3), f"{bajo:.3f} a {alto:.3f}", "Sí" if bajo > 0 else ("No" if alto >= 0 else "Peor")
+    dif_orden = [average_precision_score(y_p[i], p_sin[i]) - average_precision_score(y_p[i], puntaje_avance[i]) for i in remuestras]
+    dif_costo = [costo_total(y_p[i], hoy[i], c_fn, c_fp) - costo_total(y_p[i], alerta_modelo[i], c_fn, c_fp) for i in remuestras]
+    no_hoy = np.flatnonzero(~hoy)
+    rng = np.random.default_rng(config["modelo"]["semilla"])
+    dif_nuevos, dif_nuevos_avance = [], []
+    for _ in range(2000):
+        i = rng.choice(no_hoy, len(no_hoy))
+        if 0 < y_p[i].sum() < len(i):
+            ap_modelo = average_precision_score(y_p[i], p_sin[i])
+            dif_nuevos.append(ap_modelo - y_p[i].mean())
+            dif_nuevos_avance.append(ap_modelo - average_precision_score(y_p[i], puntaje_avance[i]))
+    modelo = tabla["metodo"] == "Modelo integrado"
+    for col, valores in [("orden_vs_avance", dif_orden), ("ahorro_costo_vs_persistencia", dif_costo),
+                         ("orden_nuevos_vs_azar", dif_nuevos), ("orden_nuevos_vs_avance", dif_nuevos_avance)]:
+        media, intervalo, verificable = ic(valores)
+        tabla.loc[modelo, f"{col}"] = media
+        tabla.loc[modelo, f"{col}_ic95"] = intervalo
+        tabla.loc[modelo, f"{col}_verificable"] = verificable
+    return tabla
+
+
 def entrenar_y_evaluar(meta: pd.DataFrame, config: dict, completo: bool = True) -> dict[str, pd.DataFrame]:
     """Entrena, calibra, elige el umbral por costos, evalúa y explica.
 
@@ -248,6 +318,7 @@ def entrenar_y_evaluar(meta: pd.DataFrame, config: dict, completo: bool = True) 
     X_todo, grupos = _variables(meta), meta["meta_producto_codigo"]
     cortes = sorted(meta.loc[meta["tiene_datos_financieros"], "fecha_corte"].unique())
     metricas, importancias, predicciones, particion, calibracion, costos, explicaciones = [], [], [], [], [], [], []
+    lineas_base = []
 
     for objetivo in objetivos:
         usable = meta["tiene_datos_financieros"] & meta[objetivo].notna()
@@ -363,6 +434,9 @@ def entrenar_y_evaluar(meta: pd.DataFrame, config: dict, completo: bool = True) 
                            "sensibilidad": round(recall_score(y_p, a), 3), "costo_total": costo_total(y_p, a, razon, 1),
                            "es_la_configurada": "Sí" if razon == c_fn / c_fp else "No"})
 
+        if objetivo == objetivos[0]:
+            lineas_base.append(_comparar_lineas_base(meta, pru, y_p, p, p_sin, umbral, objetivo, config, remuestras))
+
         # Importancia global: por permutación y por SHAP (contribución media absoluta), en los cortes de prueba.
         imp = permutation_importance(modelo, X_todo.loc[pru, columnas], y_p, n_repeats=10,
                                      random_state=semilla, scoring="average_precision")
@@ -408,6 +482,7 @@ def entrenar_y_evaluar(meta: pd.DataFrame, config: dict, completo: bool = True) 
     return {"gold_modelo_particion": pd.DataFrame(particion), "gold_modelo_metricas": pd.DataFrame(metricas),
             "gold_modelo_importancia": importancias, "gold_modelo_calibracion": pd.DataFrame(calibracion),
             "gold_modelo_costos": pd.DataFrame(costos), "gold_modelo_explicacion": pd.DataFrame(explicaciones),
+            "gold_modelo_linea_base": pd.concat(lineas_base, ignore_index=True),
             "gold_prediccion_riesgo": pd.concat(predicciones, ignore_index=True)}
 
 

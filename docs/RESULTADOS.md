@@ -10,8 +10,9 @@ Fecha: 13 de noviembre de 2026. Datos: 425 metas producto en 9 cortes trimestral
 | ¿Las barreras narradas se asocian con menor eficiencia? (hipótesis auxiliar 2) | **Sí**, en los tres cortes donde se pudo probar |
 | ¿El modelo integrado anticipa mejor el rezago que uno solo financiero? (hipótesis central H1) | **Sí**, con mejora verificable |
 | ¿Esa mejora se debe a la eficiencia DEA y al texto? | **No se puede afirmar.** La mejora viene del avance físico; DEA y texto no añaden nada verificable todavía |
+| ¿El modelo le gana a la respuesta obvia («la meta rezagada hoy seguirá rezagada»)? | **No.** En los cortes de prueba la persistencia rinde igual o mejor (sección 4, «Frente a la respuesta obvia»): el rezago es muy persistente y el avance actual ya contiene casi toda la información |
 
-El último punto es el más importante para no sobreinterpretar: H1 se cumple tal como está escrita, pero la parte novedosa del proyecto (DEA y texto como predictores) aún no demuestra aporte.
+Los dos últimos puntos son los más importantes para no sobreinterpretar: H1 se cumple tal como está escrita (frente a la línea base financiera), pero ni la parte novedosa del proyecto (DEA y texto como predictores) ni el modelo en su conjunto superan, de forma verificable, a la regla simple de persistencia.
 
 ## 1. Eficiencia técnica (DEA)
 
@@ -141,6 +142,25 @@ Se reportan dos tipos de medida:
 - **La línea base financiera predice poco.** Saber cuánto dinero se comprometió casi no anticipa el rezago físico.
 - **El avance físico es lo que predice.** Añadirlo duplica el desempeño. Las variables que más pesan son el avance del año y si la meta ya está rezagada.
 - **DEA y texto no añaden nada verificable.** Frente al modelo financiero + físico, el aporte conjunto es de −0,011 (entre −0,031 y +0,009): indistinguible de cero.
+
+### Frente a la respuesta obvia: la persistencia
+
+La línea base financiera no usa el avance actual, así que no responde la pregunta que haría cualquier evaluador: ¿el modelo le gana a la regla «la meta que hoy está rezagada seguirá rezagada»? La tabla `gold_modelo_linea_base` lo mide en los mismos cortes de prueba (850 metas, 174 rezagos en el corte siguiente):
+
+| Método | Señaladas | Detectados | Omitidos | Falsas alarmas | Precisión | Sensibilidad | Costo (5 × omitidos + falsas) |
+|---|---|---|---|---|---|---|---|
+| Persistencia (rezagada hoy) | 185 | 141 | 33 | 44 | 0,76 | 0,81 | 209 |
+| Modelo integrado | 189 | 139 | 35 | 50 | 0,74 | 0,80 | 225 |
+| Combinada (rezagada hoy o alerta del modelo) | 194 | 143 | 31 | 51 | 0,74 | 0,82 | 206 |
+
+- **El rezago es muy persistente.** De los 174 rezagos del corte siguiente, 141 (81 %) ya estaban rezagados. La persistencia los detecta todos y, por definición, no anticipa ninguno de los 33 nuevos.
+- **El modelo no le gana a la persistencia.** Ordena las metas un poco peor que el simple orden por avance dentro de su tipo (−0,020 en PR-AUC, intervalo de −0,063 a +0,022) y cuesta 16 puntos más (intervalo de −43 a +8). Ninguna de las dos diferencias es verificable: en la práctica, rinden igual.
+- **En los rezagos nuevos, el modelo apenas aporta.** Entre las metas que hoy no están rezagadas, ordena mejor que el azar (PR-AUC 0,119 frente a 0,050, verificable), pero no mejor que el orden por avance (0,177; diferencia de −0,065, intervalo de −0,181 a +0,056). Con su umbral detecta 2 de los 33 rezagos nuevos.
+
+**Qué significa.** El avance físico actual concentra casi toda la información sobre el rezago del trimestre siguiente: la meta que va rezagada tiende a seguirlo, y la que se va a rezagar suele ser la que está justo por encima de la línea. Es un hallazgo en sí mismo y tiene dos consecuencias:
+
+1. **Para el seguimiento**, una regla simple y explicable (persistencia, o el orden por avance dentro de su tipo) ya es una buena herramienta de priorización; el modelo añade probabilidades calibradas y explicaciones, no más aciertos.
+2. **Para la investigación**, la pregunta que queda abierta es la de los rezagos *nuevos* (metas que entran en rezago). Modelarla de forma específica, con más cortes y con relatos en todos ellos, es el siguiente paso natural.
 
 ### Por qué el texto no aporta (todavía)
 
