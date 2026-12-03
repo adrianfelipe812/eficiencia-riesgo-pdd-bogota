@@ -24,6 +24,7 @@ El anteproyecto está en `Ante-proyecto-final.pdf`.
 | [docs/AUDITORIA.md](docs/AUDITORIA.md) | Cómo se verificó que los datos y la clasificación son confiables |
 | [docs/TABLERO.md](docs/TABLERO.md) | Cómo se usa el tablero, qué reglas aplica y cómo se reconstruye |
 | [docs/REVISION_AUTOMATICA.md](docs/REVISION_AUTOMATICA.md) | Qué revisa GitHub en cada PR y qué hacer si sale en rojo |
+| [docs/ACTUALIZACION_AUTOMATICA.md](docs/ACTUALIZACION_AUTOMATICA.md) | Cómo se actualiza solo cada semana desde sdp.gov.co hasta el tablero publicado |
 | [docs/PUBLICACION_WEB.md](docs/PUBLICACION_WEB.md) | Publicación del tablero en GitHub Pages: qué se publica y cómo activarla |
 | [docs/DECISIONES_GRAFICAS.md](docs/DECISIONES_GRAFICAS.md) | Por qué cada gráfica del tablero es como es |
 | [docs/ACUERDOS_CON_LA_ENTIDAD.md](docs/ACUERDOS_CON_LA_ENTIDAD.md) | Decisiones que hay que acordar con quienes usarán las alertas, con espacio para registrarlas |
@@ -72,6 +73,8 @@ Este procedimiento se probó en una copia limpia del repositorio, con un entorno
 
 | Comando | Qué hace |
 |---|---|
+| `python scripts/actualizar_desde_sdp.py` | Busca en sdp.gov.co cortes nuevos, los descarga, los lleva a Silver y regenera Gold y el tablero (`--solo-buscar` solo lista) |
+| `python scripts/validar_scraper.py` | Comprueba que el scraper del repositorio reproduce Silver desde los Excel originales |
 | `python scripts/normalizar_entidades.py` | Normaliza las entidades en Silver a partir de `data/raw/Normalizacion_Entidades.xlsx` (antes de construir Gold) |
 | `python scripts/ponderar_plan.py` | Lleva a Silver las ponderaciones de la SDP (`data/raw/segplan/`) y el avance oficial por nivel del Plan (antes de construir Gold) |
 | `python scripts/construir_gold.py` | Regenera las tablas de `data/gold/` (sobrescribe las publicadas) |

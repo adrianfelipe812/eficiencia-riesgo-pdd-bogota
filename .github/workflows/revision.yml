@@ -56,5 +56,8 @@ jobs:
       - name: 3. Muestra del tablero contra los Excel originales de la SDP
         run: python scripts/validar_muestra.py
 
-      - name: 4. Reproducción completa (datos, Gold, auditoría y tablero)
+      - name: 4. El scraper del repositorio reproduce Silver desde los Excel originales
+        run: python scripts/validar_scraper.py
+
+      - name: 5. Reproducción completa (datos, Gold, auditoría y tablero)
         run: python scripts/reproducir.py

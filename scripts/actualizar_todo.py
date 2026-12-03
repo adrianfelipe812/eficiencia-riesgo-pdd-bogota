@@ -1,4 +1,7 @@
-"""Actualiza todo el proyecto cuando la SDP publica un corte nuevo.
+"""Actualiza todo el proyecto a partir de una descarga del scraper EXTERNO (SDP_BCS_Pipeline_Optimizado).
+
+Para descargar directamente de la SDP, sin el scraper externo, use scripts/actualizar_desde_sdp.py, que
+además corre cada semana en GitHub Actions (docs/ACTUALIZACION_AUTOMATICA.md).
 
 Uso, desde la raíz del repositorio:
     python scripts/actualizar_todo.py "C:/ruta/a/SDP_BCS_Pipeline_Optimizado/data"

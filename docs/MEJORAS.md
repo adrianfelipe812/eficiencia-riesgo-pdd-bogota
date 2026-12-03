@@ -159,6 +159,7 @@ Se agregó `scripts/validar_muestra.py`, que compara una muestra al azar de meta
 | Avance con sector o entidad | Ya no queda en blanco: se calcula con las ponderaciones de la SDP y se indica que es un cálculo (la SDP no lo publica por sector ni entidad) |
 | Quitar un filtro | Arriba del panel de filtros, cada filtro activo tiene su «×» |
 | Enlace oficial SDP | Una sola vez, debajo del último archivo de descargas |
+| Scraper propio y actualización automática | `pdd/sdp.py` busca y descarga los archivos de la SDP y construye Silver (reproduce el Silver existente: 11.117 filas, ninguna distinta). Cada lunes GitHub Actions busca cortes nuevos, regenera todo, verifica y abre un PR; tras el merge, la página se publica sola |
 | Limpiar filtros | Botón visible debajo de «Filtros» cuando hay filtros activos (`ajustar_limpiar.py`) |
 | Enlace oficial SDP | Abre la página oficial de seguimiento de la SDP, en vez de descargar el archivo directo |
 | Construcción | `construir_plantilla.py` comprueba que quedaron todos los ajustes y revisa la sintaxis del programa con Node |
