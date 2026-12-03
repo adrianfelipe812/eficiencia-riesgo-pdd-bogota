@@ -30,7 +30,16 @@ OBLIGATORIOS = {"scripts/ponderar_plan.py", "scripts/construir_gold.py", "script
 
 def main() -> int:
     print("1/3 Buscando publicaciones en sdp.gov.co…")
-    publicados = sdp.descubrir()
+    try:
+        publicados = sdp.descubrir()
+    except sdp.SinConexionSDP as error:
+        print(f"\nERROR: {error}")
+        return 2
+    if not publicados:
+        # La SDP ya publicó al menos 16 archivos del Plan: no encontrar ninguno es un fallo, no una buena noticia.
+        print("\nERROR: no se encontró ningún archivo publicado del Plan BCS. La SDP pudo cambiar sus páginas;"
+              " revise pdd/sdp.py (TIPOS_DE_PAGINA y clasificar).")
+        return 2
     faltan = [a for a in publicados if not sdp.ya_tiene(a["tipo"], a["corte"])]
     print(f"   {len(publicados)} archivos publicados del Plan BCS; {len(faltan)} de cortes que el repositorio no tiene")
     for a in faltan:

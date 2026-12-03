@@ -46,18 +46,36 @@ SILVER = {"meta": "avance_plan/meta_producto.csv", "indicador": "avance_plan/ind
 
 
 # ----------------------------------------------------------------------------------------------- red
-def _leer_url(url: str, intentos: int = 3) -> bytes | None:
+class SinConexionSDP(RuntimeError):
+    """sdp.gov.co no responde: no se puede saber si hay cortes nuevos (no es lo mismo que «no hay nada nuevo»)."""
+
+
+ULTIMO_ERROR: dict[str, str] = {}
+
+
+def _leer_url(url: str, intentos: int = 2, espera: int = 30) -> bytes | None:
+    """Contenido de la dirección, o None si no existe (404). Los demás fallos (tiempo agotado, conexión
+    rechazada, 403…) también devuelven None, pero quedan en ULTIMO_ERROR para poder distinguirlos."""
     for intento in range(intentos):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": AGENTE}), timeout=60) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": AGENTE}), timeout=espera) as r:
+                ULTIMO_ERROR.pop(url, None)
                 return r.read()
         except urllib.error.HTTPError as e:
+            ULTIMO_ERROR[url] = f"HTTP {e.code}"
             if e.code == 404:
                 return None
-        except (urllib.error.URLError, TimeoutError):
-            pass
+        except (urllib.error.URLError, TimeoutError, OSError) as e:
+            ULTIMO_ERROR[url] = f"{type(e).__name__}: {getattr(e, 'reason', e)}"
         time.sleep(2 * (intento + 1))
     return None
+
+
+def comprobar_conexion() -> None:
+    """Falla de inmediato, con el motivo, si la página de seguimiento de la SDP no responde."""
+    if _leer_url(BASE) is None:
+        raise SinConexionSDP(f"No se pudo leer {BASE} ({ULTIMO_ERROR.get(BASE, 'sin respuesta')}). "
+                             "Sin esa página no se puede saber si hay cortes nuevos.")
 
 
 def corte_del_nombre(nombre: str) -> str | None:
@@ -84,7 +102,9 @@ def clasificar(nombre: str) -> str | None:
 
 
 def descubrir(max_sufijo: int = 40) -> list[dict]:
-    """Archivos publicados por la SDP para el Plan BCS: [{tipo, corte, nombre, url, pagina}]."""
+    """Archivos publicados por la SDP para el Plan BCS: [{tipo, corte, nombre, url, pagina}].
+    Lanza SinConexionSDP si la SDP no responde, en vez de devolver una lista vacía que parecería «sin novedades»."""
+    comprobar_conexion()
     paginas = []
     for tipo in TIPOS_DE_PAGINA:
         vacias = 0
