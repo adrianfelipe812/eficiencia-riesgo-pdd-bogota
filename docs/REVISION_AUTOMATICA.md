@@ -11,7 +11,8 @@ marca verde (todo bien) o roja (algo falló), con el detalle de cada paso en la 
 | 1. Pruebas automáticas | `python -m pytest -q` | Alguna función dejó de hacer lo esperado |
 | 2. Plantilla del tablero | Reconstruye `tablero/plantilla_foco.html` con los `scripts/ajustar_*.py`, revisa la sintaxis del programa con Node y confirma que coincide con la que está en el repositorio | Un ajuste tiene un error que dejaría el tablero en blanco, o se cambió un script sin regenerar la plantilla |
 | 3. Muestra contra la SDP | `python scripts/validar_muestra.py`: metas y actividades del tablero frente a los Excel originales | Una cifra del tablero no coincide con la fuente |
-| 4. Reproducción completa | `python scripts/reproducir.py`: huellas de los archivos de entrada, reconstrucción de Gold, controles de calidad, auditoría contra los originales y tablero publicado | Las tablas o el tablero publicados no salen de los datos y el código del repositorio |
+| 4. Scraper | `python scripts/validar_scraper.py`: el scraper del repositorio reproduce Silver desde los Excel originales | Un cambio en `pdd/sdp.py` altera cómo se leen los archivos de la SDP |
+| 5. Reproducción completa | `python scripts/reproducir.py`: huellas de los archivos de entrada, reconstrucción de Gold, controles de calidad, auditoría contra los originales y tablero publicado | Las tablas o el tablero publicados no salen de los datos y el código del repositorio |
 
 Se usan Python 3.14 y las versiones exactas de `requirements.txt`, las mismas con las que se generaron
 los resultados. La revisión completa tarda unos minutos, sobre todo por el paso 4, que vuelve a entrenar el
